@@ -77,7 +77,8 @@
    "title": "Dr. Squatch $9M settlement",
    "value_desc": "$0.50/product, up to $12.50",
    "verified": "2026-10-07",
-   "verification": "primary"
+   "verification": "primary",
+   "status": "expired"
   },
   {
    "beat": "unclaimed-property",
@@ -769,7 +770,8 @@
    "proof_required": "notice-id",
    "verified": "2026-10-10",
    "verification": "secondary",
-   "source_note": "Verified 2026-10-10 via claimdepot + classaction.org (official site FinastraDataSettlement.com; Simpluris admin; prelim approval Aug 19, 2026)"
+   "source_note": "Verified 2026-10-10 via claimdepot + classaction.org (official site FinastraDataSettlement.com; Simpluris admin; prelim approval Aug 19, 2026)",
+   "status": "expired"
   },
   {
    "id": "amca-saca-2026",

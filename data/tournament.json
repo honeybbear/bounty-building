@@ -1,12 +1,12 @@
 {
- "run_date": "2026-11-27",
+ "run_date": "2026-11-28",
  "seed": 42,
  "banned_beats": [
   "settlements-no-proof"
  ],
  "opportunity_count": 153,
  "scorable_opportunity_count": 148,
- "active_opportunity_count": 84,
+ "active_opportunity_count": 82,
  "rounds": [
   {
    "round": 1,
