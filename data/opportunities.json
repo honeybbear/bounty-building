@@ -410,7 +410,8 @@
    "title": "Equifax $30M hard inquiry dispute settlement",
    "value_desc": "Est. $100-$400 per valid claim (certified ~$300, general ~$100, NY subclass ~$400; pro rata estimates)",
    "verified": "2026-10-07",
-   "verification": "secondary"
+   "verification": "secondary",
+   "status": "expired"
   },
   {
    "beat": "settlements-new",
