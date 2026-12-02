@@ -1,12 +1,12 @@
 {
- "run_date": "2026-11-30",
+ "run_date": "2026-12-02",
  "seed": 42,
  "banned_beats": [
   "settlements-no-proof"
  ],
  "opportunity_count": 153,
  "scorable_opportunity_count": 148,
- "active_opportunity_count": 81,
+ "active_opportunity_count": 75,
  "rounds": [
   {
    "round": 1,
@@ -16,33 +16,33 @@
     "H-027",
     "H-003",
     "H-087",
-    "H-098",
     "H-015",
+    "H-098",
     "H-074",
     "H-086",
     "H-039",
-    "H-062",
     "H-051",
+    "H-062",
     "H-038",
     "H-058",
-    "H-100",
     "H-075",
     "H-063",
     "H-036",
     "H-072",
     "H-082",
-    "H-016",
-    "H-076",
+    "H-100",
+    "H-084",
     "H-026",
     "H-002",
-    "H-084",
-    "H-028",
-    "H-064",
+    "H-016",
     "H-065",
+    "H-076",
     "H-017",
-    "H-052",
     "H-046",
     "H-011",
+    "H-028",
+    "H-064",
+    "H-052",
     "H-032",
     "H-020",
     "H-044",
@@ -53,43 +53,43 @@
     "H-053",
     "H-094",
     "H-071",
-    "H-008",
     "H-048",
+    "H-008",
+    "H-096",
     "H-077",
     "H-047",
-    "H-096",
     "H-055",
     "H-022",
-    "H-014",
     "H-031",
     "H-024",
+    "H-014",
     "H-091",
     "H-019",
     "H-095",
-    "H-088",
     "H-099",
-    "H-040",
     "H-068",
     "H-089",
-    "H-018",
     "H-060",
+    "H-018",
     "H-056",
     "H-033",
     "H-041",
+    "H-088",
     "H-090",
     "H-070",
-    "H-079",
     "H-012",
+    "H-079",
+    "H-040",
     "H-006",
     "H-035",
     "H-054",
     "H-030",
     "H-023",
     "H-069",
-    "H-004",
     "H-080",
     "H-009",
     "H-081",
+    "H-004",
     "H-092",
     "H-078",
     "H-043",
@@ -123,33 +123,33 @@
     "H-027",
     "H-003",
     "H-087",
-    "H-098",
     "H-015",
+    "H-098",
     "H-074",
     "H-086",
     "H-039",
-    "H-062",
     "H-051",
+    "H-062",
     "H-038",
     "H-058",
-    "H-100",
     "H-075",
     "H-063",
     "H-036",
     "H-072",
     "H-082",
-    "H-016",
-    "H-076",
+    "H-100",
+    "H-084",
     "H-026",
     "H-002",
-    "H-084",
-    "H-028",
-    "H-064",
+    "H-016",
     "H-065",
+    "H-076",
     "H-017",
-    "H-052",
     "H-046",
     "H-011",
+    "H-028",
+    "H-064",
+    "H-052",
     "H-032",
     "H-020",
     "H-044",
@@ -160,45 +160,45 @@
     "H-053",
     "H-094",
     "H-071",
-    "H-008",
     "H-048",
+    "H-008",
+    "H-096",
     "H-077",
     "H-047",
-    "H-096",
     "H-055",
     "H-022",
-    "H-014",
-    "H-031"
+    "H-031",
+    "H-024"
    ],
    "eliminated": [
-    "H-024",
+    "H-014",
     "H-091",
     "H-019",
     "H-095",
-    "H-088",
     "H-099",
-    "H-040",
     "H-068",
     "H-089",
-    "H-018",
     "H-060",
+    "H-018",
     "H-056",
     "H-033",
     "H-041",
+    "H-088",
     "H-090",
     "H-070",
-    "H-079",
     "H-012",
+    "H-079",
+    "H-040",
     "H-006",
     "H-035",
     "H-054",
     "H-030",
     "H-023",
     "H-069",
-    "H-004",
     "H-080",
     "H-009",
     "H-081",
+    "H-004",
     "H-092",
     "H-078",
     "H-043",
@@ -231,35 +231,35 @@
     "H-027",
     "H-003",
     "H-087",
-    "H-098",
     "H-015",
+    "H-098",
     "H-074",
     "H-086",
     "H-039",
-    "H-062",
     "H-051",
+    "H-062",
     "H-038",
     "H-058",
-    "H-100",
     "H-075",
     "H-063",
     "H-036",
     "H-072",
     "H-082",
-    "H-016",
-    "H-076",
+    "H-100",
+    "H-084",
     "H-026",
     "H-002",
-    "H-084",
-    "H-028"
+    "H-016",
+    "H-065",
+    "H-076"
    ],
    "eliminated": [
-    "H-064",
-    "H-065",
     "H-017",
-    "H-052",
     "H-046",
     "H-011",
+    "H-028",
+    "H-064",
+    "H-052",
     "H-032",
     "H-020",
     "H-044",
@@ -270,15 +270,15 @@
     "H-053",
     "H-094",
     "H-071",
-    "H-008",
     "H-048",
+    "H-008",
+    "H-096",
     "H-077",
     "H-047",
-    "H-096",
     "H-055",
     "H-022",
-    "H-014",
-    "H-031"
+    "H-031",
+    "H-024"
    ]
   },
   {
@@ -289,29 +289,29 @@
     "H-027",
     "H-003",
     "H-087",
-    "H-098",
     "H-015",
+    "H-098",
     "H-074",
     "H-086",
     "H-039",
-    "H-062",
     "H-051",
+    "H-062",
     "H-038"
    ],
    "eliminated": [
     "H-058",
-    "H-100",
     "H-075",
     "H-063",
     "H-036",
     "H-072",
     "H-082",
-    "H-016",
-    "H-076",
+    "H-100",
+    "H-084",
     "H-026",
     "H-002",
-    "H-084",
-    "H-028"
+    "H-016",
+    "H-065",
+    "H-076"
    ]
   },
   {
@@ -322,15 +322,15 @@
     "H-027",
     "H-003",
     "H-087",
-    "H-098",
-    "H-015"
+    "H-015",
+    "H-098"
    ],
    "eliminated": [
     "H-074",
     "H-086",
     "H-039",
-    "H-062",
     "H-051",
+    "H-062",
     "H-038"
    ]
   },
@@ -344,8 +344,8 @@
    ],
    "eliminated": [
     "H-087",
-    "H-098",
-    "H-015"
+    "H-015",
+    "H-098"
    ]
   }
  ],
@@ -354,21 +354,21 @@
    "id": "H-050",
    "name": "Peppy Marmot",
    "beat": "settlements-breach",
-   "score": 4.3068,
+   "score": 3.9755,
    "kind": "hunter"
   },
   {
    "id": "H-027",
    "name": "Slick Raccoon",
    "beat": "settlements-new",
-   "score": 3.4658,
+   "score": 3.627,
    "kind": "hunter"
   },
   {
    "id": "H-003",
    "name": "Lucky Mole",
    "beat": "settlements-new",
-   "score": 3.3233,
+   "score": 3.4779,
    "kind": "hunter"
   }
  ],
@@ -377,7 +377,7 @@
    "id": "H-050",
    "name": "Peppy Marmot",
    "beat": "settlements-breach",
-   "score": 4.3068,
+   "score": 3.9755,
    "kind": "hunter",
    "rank": 1
   },
@@ -385,7 +385,7 @@
    "id": "H-027",
    "name": "Slick Raccoon",
    "beat": "settlements-new",
-   "score": 3.4658,
+   "score": 3.627,
    "kind": "hunter",
    "rank": 2
   },
@@ -393,7 +393,7 @@
    "id": "H-003",
    "name": "Lucky Mole",
    "beat": "settlements-new",
-   "score": 3.3233,
+   "score": 3.4779,
    "kind": "hunter",
    "rank": 3
   },
@@ -401,23 +401,23 @@
    "id": "H-087",
    "name": "Bold Raccoon",
    "beat": "settlements-new",
-   "score": 3.3208,
+   "score": 3.4753,
    "kind": "hunter",
    "rank": 4
-  },
-  {
-   "id": "H-098",
-   "name": "Calm Beaver",
-   "beat": "settlements-breach",
-   "score": 3.2431,
-   "kind": "hunter",
-   "rank": 5
   },
   {
    "id": "H-015",
    "name": "Dusty Fox",
    "beat": "settlements-new",
-   "score": 3.1379,
+   "score": 3.2839,
+   "kind": "hunter",
+   "rank": 5
+  },
+  {
+   "id": "H-098",
+   "name": "Calm Beaver",
+   "beat": "settlements-breach",
+   "score": 2.9936,
    "kind": "hunter",
    "rank": 6
   },
@@ -425,7 +425,7 @@
    "id": "H-074",
    "name": "Wily Hawk",
    "beat": "settlements-breach",
-   "score": 2.9136,
+   "score": 2.6895,
    "kind": "hunter",
    "rank": 7
   },
@@ -433,7 +433,7 @@
    "id": "H-086",
    "name": "Bold Otter",
    "beat": "settlements-breach",
-   "score": 2.8095,
+   "score": 2.5933,
    "kind": "hunter",
    "rank": 8
   },
@@ -441,23 +441,23 @@
    "id": "H-039",
    "name": "Rusty Coyote",
    "beat": "settlements-new",
-   "score": 2.4652,
+   "score": 2.5798,
    "kind": "hunter",
    "rank": 9
-  },
-  {
-   "id": "H-062",
-   "name": "Sharp Badger",
-   "beat": "settlements-breach",
-   "score": 2.413,
-   "kind": "hunter",
-   "rank": 10
   },
   {
    "id": "H-051",
    "name": "Frugal Ferret",
    "beat": "settlements-new",
-   "score": 2.1907,
+   "score": 2.2926,
+   "kind": "hunter",
+   "rank": 10
+  },
+  {
+   "id": "H-062",
+   "name": "Sharp Badger",
+   "beat": "settlements-breach",
+   "score": 2.2274,
    "kind": "hunter",
    "rank": 11
   },
@@ -465,7 +465,7 @@
    "id": "H-038",
    "name": "Rusty Beaver",
    "beat": "settlements-breach",
-   "score": 1.688,
+   "score": 1.5582,
    "kind": "hunter",
    "rank": 12
   },
@@ -478,44 +478,36 @@
    "rank": 13
   },
   {
-   "id": "H-100",
-   "name": "Calm Marmot",
-   "beat": "bank-bonuses",
-   "score": 1.1225,
-   "kind": "hunter",
-   "rank": 14
-  },
-  {
    "id": "H-075",
    "name": "Wily Fox",
    "beat": "settlements-new",
-   "score": 1.1009,
+   "score": 1.1521,
    "kind": "hunter",
-   "rank": 15
+   "rank": 14
   },
   {
    "id": "H-063",
    "name": "Sharp Mole",
    "beat": "settlements-new",
-   "score": 0.9761,
+   "score": 1.0215,
    "kind": "hunter",
-   "rank": 16
+   "rank": 15
   },
   {
    "id": "H-036",
    "name": "Rusty Otter",
    "beat": "state-programs",
-   "score": 0.9484,
+   "score": 0.9873,
    "kind": "hunter",
-   "rank": 17
+   "rank": 16
   },
   {
    "id": "H-072",
    "name": "Wily Badger",
    "beat": "state-programs",
-   "score": 0.9113,
+   "score": 0.9488,
    "kind": "hunter",
-   "rank": 18
+   "rank": 17
   },
   {
    "id": "H-082",
@@ -523,63 +515,47 @@
    "beat": "warranty-claims",
    "score": 0.9094,
    "kind": "hunter",
+   "rank": 18
+  },
+  {
+   "id": "H-100",
+   "name": "Calm Marmot",
+   "beat": "bank-bonuses",
+   "score": 0.869,
+   "kind": "hunter",
    "rank": 19
-  },
-  {
-   "id": "H-016",
-   "name": "Dusty Otter",
-   "beat": "bank-bonuses",
-   "score": 0.8933,
-   "kind": "hunter",
-   "rank": 20
-  },
-  {
-   "id": "H-076",
-   "name": "Wily Otter",
-   "beat": "bank-bonuses",
-   "score": 0.8712,
-   "kind": "hunter",
-   "rank": 21
-  },
-  {
-   "id": "H-026",
-   "name": "Slick Otter",
-   "beat": "settlements-breach",
-   "score": 0.7551,
-   "kind": "hunter",
-   "rank": 22
-  },
-  {
-   "id": "H-002",
-   "name": "Lucky Badger",
-   "beat": "settlements-breach",
-   "score": 0.7523,
-   "kind": "hunter",
-   "rank": 23
   },
   {
    "id": "H-084",
    "name": "Bold Hawk",
    "beat": "state-programs",
-   "score": 0.686,
+   "score": 0.7142,
    "kind": "hunter",
-   "rank": 24
+   "rank": 20
   },
   {
-   "id": "H-028",
-   "name": "Slick Beaver",
-   "beat": "bank-bonuses",
-   "score": 0.6852,
+   "id": "H-026",
+   "name": "Slick Otter",
+   "beat": "settlements-breach",
+   "score": 0.697,
    "kind": "hunter",
-   "rank": 25
+   "rank": 21
   },
   {
-   "id": "H-064",
-   "name": "Sharp Hawk",
-   "beat": "bank-bonuses",
-   "score": 0.6829,
+   "id": "H-002",
+   "name": "Lucky Badger",
+   "beat": "settlements-breach",
+   "score": 0.6944,
    "kind": "hunter",
-   "rank": 26
+   "rank": 22
+  },
+  {
+   "id": "H-016",
+   "name": "Dusty Otter",
+   "beat": "bank-bonuses",
+   "score": 0.6916,
+   "kind": "hunter",
+   "rank": 23
   },
   {
    "id": "H-065",
@@ -587,7 +563,15 @@
    "beat": "unclaimed-property",
    "score": 0.6808,
    "kind": "hunter",
-   "rank": 27
+   "rank": 24
+  },
+  {
+   "id": "H-076",
+   "name": "Wily Otter",
+   "beat": "bank-bonuses",
+   "score": 0.6744,
+   "kind": "hunter",
+   "rank": 25
   },
   {
    "id": "H-017",
@@ -595,15 +579,7 @@
    "beat": "unclaimed-property",
    "score": 0.6627,
    "kind": "hunter",
-   "rank": 28
-  },
-  {
-   "id": "H-052",
-   "name": "Frugal Badger",
-   "beat": "bank-bonuses",
-   "score": 0.6155,
-   "kind": "hunter",
-   "rank": 29
+   "rank": 26
   },
   {
    "id": "H-046",
@@ -611,13 +587,37 @@
    "beat": "warranty-claims",
    "score": 0.5763,
    "kind": "hunter",
-   "rank": 30
+   "rank": 27
   },
   {
    "id": "H-011",
    "name": "Dusty Ferret",
    "beat": "employer-benefits",
    "score": 0.5508,
+   "kind": "hunter",
+   "rank": 28
+  },
+  {
+   "id": "H-028",
+   "name": "Slick Beaver",
+   "beat": "bank-bonuses",
+   "score": 0.5305,
+   "kind": "hunter",
+   "rank": 29
+  },
+  {
+   "id": "H-064",
+   "name": "Sharp Hawk",
+   "beat": "bank-bonuses",
+   "score": 0.5287,
+   "kind": "hunter",
+   "rank": 30
+  },
+  {
+   "id": "H-052",
+   "name": "Frugal Badger",
+   "beat": "bank-bonuses",
+   "score": 0.4765,
    "kind": "hunter",
    "rank": 31
   },
@@ -702,20 +702,28 @@
    "rank": 41
   },
   {
+   "id": "H-048",
+   "name": "Peppy Beaver",
+   "beat": "state-programs",
+   "score": 0.3573,
+   "kind": "hunter",
+   "rank": 42
+  },
+  {
    "id": "H-008",
    "name": "Lucky Beaver",
    "beat": "grocery-cashback-apps",
    "score": 0.3564,
    "kind": "hunter",
-   "rank": 42
+   "rank": 43
   },
   {
-   "id": "H-048",
-   "name": "Peppy Beaver",
+   "id": "H-096",
+   "name": "Calm Otter",
    "beat": "state-programs",
-   "score": 0.3432,
+   "score": 0.3369,
    "kind": "hunter",
-   "rank": 43
+   "rank": 44
   },
   {
    "id": "H-077",
@@ -723,21 +731,13 @@
    "beat": "unclaimed-property",
    "score": 0.3325,
    "kind": "hunter",
-   "rank": 44
+   "rank": 45
   },
   {
    "id": "H-047",
    "name": "Peppy Raccoon",
    "beat": "employer-benefits",
    "score": 0.3306,
-   "kind": "hunter",
-   "rank": 45
-  },
-  {
-   "id": "H-096",
-   "name": "Calm Otter",
-   "beat": "state-programs",
-   "score": 0.3236,
    "kind": "hunter",
    "rank": 46
   },
@@ -758,26 +758,26 @@
    "rank": 48
   },
   {
-   "id": "H-014",
-   "name": "Dusty Hawk",
-   "beat": "settlements-breach",
-   "score": 0.2859,
-   "kind": "hunter",
-   "rank": 49
-  },
-  {
    "id": "H-031",
    "name": "Rusty Ferret",
    "beat": "tax-credits",
    "score": 0.2761,
    "kind": "hunter",
-   "rank": 50
+   "rank": 49
   },
   {
    "id": "H-024",
    "name": "Slick Hawk",
    "beat": "state-programs",
-   "score": 0.2573,
+   "score": 0.2678,
+   "kind": "hunter",
+   "rank": 50
+  },
+  {
+   "id": "H-014",
+   "name": "Dusty Hawk",
+   "beat": "settlements-breach",
+   "score": 0.2639,
    "kind": "hunter",
    "rank": 51
   },
@@ -806,28 +806,12 @@
    "rank": 54
   },
   {
-   "id": "H-088",
-   "name": "Bold Beaver",
-   "beat": "bank-bonuses",
-   "score": 0.2325,
-   "kind": "hunter",
-   "rank": 55
-  },
-  {
    "id": "H-099",
    "name": "Calm Coyote",
    "beat": "settlements-new",
-   "score": 0.2259,
+   "score": 0.2364,
    "kind": "hunter",
-   "rank": 56
-  },
-  {
-   "id": "H-040",
-   "name": "Rusty Marmot",
-   "beat": "bank-bonuses",
-   "score": 0.2192,
-   "kind": "hunter",
-   "rank": 57
+   "rank": 55
   },
   {
    "id": "H-068",
@@ -835,7 +819,7 @@
    "beat": "grocery-cashback-apps",
    "score": 0.2192,
    "kind": "hunter",
-   "rank": 58
+   "rank": 56
   },
   {
    "id": "H-089",
@@ -843,7 +827,15 @@
    "beat": "unclaimed-property",
    "score": 0.2179,
    "kind": "hunter",
-   "rank": 59
+   "rank": 57
+  },
+  {
+   "id": "H-060",
+   "name": "Frugal Marmot",
+   "beat": "state-programs",
+   "score": 0.2065,
+   "kind": "hunter",
+   "rank": 58
   },
   {
    "id": "H-018",
@@ -851,15 +843,7 @@
    "beat": "utility-rebates",
    "score": 0.2048,
    "kind": "hunter",
-   "rank": 60
-  },
-  {
-   "id": "H-060",
-   "name": "Frugal Marmot",
-   "beat": "state-programs",
-   "score": 0.1983,
-   "kind": "hunter",
-   "rank": 61
+   "rank": 59
   },
   {
    "id": "H-056",
@@ -867,7 +851,7 @@
    "beat": "grocery-cashback-apps",
    "score": 0.1934,
    "kind": "hunter",
-   "rank": 62
+   "rank": 60
   },
   {
    "id": "H-033",
@@ -875,7 +859,7 @@
    "beat": "telecom-refunds",
    "score": 0.1871,
    "kind": "hunter",
-   "rank": 63
+   "rank": 61
   },
   {
    "id": "H-041",
@@ -883,7 +867,15 @@
    "beat": "unclaimed-property",
    "score": 0.1818,
    "kind": "hunter",
-   "rank": 64
+   "rank": 62
+  },
+  {
+   "id": "H-088",
+   "name": "Bold Beaver",
+   "beat": "bank-bonuses",
+   "score": 0.18,
+   "kind": "hunter",
+   "rank": 63
   },
   {
    "id": "H-090",
@@ -891,13 +883,21 @@
    "beat": "utility-rebates",
    "score": 0.1783,
    "kind": "hunter",
-   "rank": 65
+   "rank": 64
   },
   {
    "id": "H-070",
    "name": "Sharp Marmot",
    "beat": "warranty-claims",
    "score": 0.1781,
+   "kind": "hunter",
+   "rank": 65
+  },
+  {
+   "id": "H-012",
+   "name": "Dusty Badger",
+   "beat": "state-programs",
+   "score": 0.1775,
    "kind": "hunter",
    "rank": 66
   },
@@ -910,10 +910,10 @@
    "rank": 67
   },
   {
-   "id": "H-012",
-   "name": "Dusty Badger",
-   "beat": "state-programs",
-   "score": 0.1705,
+   "id": "H-040",
+   "name": "Rusty Marmot",
+   "beat": "bank-bonuses",
+   "score": 0.1697,
    "kind": "hunter",
    "rank": 68
   },
@@ -966,20 +966,12 @@
    "rank": 74
   },
   {
-   "id": "H-004",
-   "name": "Lucky Hawk",
-   "beat": "bank-bonuses",
-   "score": 0.111,
-   "kind": "hunter",
-   "rank": 75
-  },
-  {
    "id": "H-080",
    "name": "Wily Marmot",
    "beat": "grocery-cashback-apps",
    "score": 0.1106,
    "kind": "hunter",
-   "rank": 76
+   "rank": 75
   },
   {
    "id": "H-009",
@@ -987,13 +979,21 @@
    "beat": "telecom-refunds",
    "score": 0.098,
    "kind": "hunter",
-   "rank": 77
+   "rank": 76
   },
   {
    "id": "H-081",
    "name": "Bold Ferret",
    "beat": "telecom-refunds",
    "score": 0.0937,
+   "kind": "hunter",
+   "rank": 77
+  },
+  {
+   "id": "H-004",
+   "name": "Lucky Hawk",
+   "beat": "bank-bonuses",
+   "score": 0.086,
    "kind": "hunter",
    "rank": 78
   },
@@ -1185,33 +1185,33 @@
      "H-027",
      "H-003",
      "H-087",
-     "H-098",
      "H-015",
+     "H-098",
      "H-074",
      "H-086",
      "H-039",
-     "H-062",
      "H-051",
+     "H-062",
      "H-038",
      "H-058",
-     "H-100",
      "H-075",
      "H-063",
      "H-036",
      "H-072",
      "H-082",
-     "H-016",
-     "H-076",
+     "H-100",
+     "H-084",
      "H-026",
      "H-002",
-     "H-084",
-     "H-028",
-     "H-064",
+     "H-016",
      "H-065",
+     "H-076",
      "H-017",
-     "H-052",
      "H-046",
      "H-011",
+     "H-028",
+     "H-064",
+     "H-052",
      "H-032",
      "H-020",
      "H-044",
@@ -1222,43 +1222,43 @@
      "H-053",
      "H-094",
      "H-071",
-     "H-008",
      "H-048",
+     "H-008",
+     "H-096",
      "H-077",
      "H-047",
-     "H-096",
      "H-055",
      "H-022",
-     "H-014",
      "H-031",
      "H-024",
+     "H-014",
      "H-091",
      "H-019",
      "H-095",
-     "H-088",
      "H-099",
-     "H-040",
      "H-068",
      "H-089",
-     "H-018",
      "H-060",
+     "H-018",
      "H-056",
      "H-033",
      "H-041",
+     "H-088",
      "H-090",
      "H-070",
-     "H-079",
      "H-012",
+     "H-079",
+     "H-040",
      "H-006",
      "H-035",
      "H-054",
      "H-030",
      "H-023",
      "H-069",
-     "H-004",
      "H-080",
      "H-009",
      "H-081",
+     "H-004",
      "H-092",
      "H-078",
      "H-043",
@@ -1292,33 +1292,33 @@
      "H-027",
      "H-003",
      "H-087",
-     "H-098",
      "H-015",
+     "H-098",
      "H-074",
      "H-086",
      "H-039",
-     "H-062",
      "H-051",
+     "H-062",
      "H-038",
      "H-058",
-     "H-100",
      "H-075",
      "H-063",
      "H-036",
      "H-072",
      "H-082",
-     "H-016",
-     "H-076",
+     "H-100",
+     "H-084",
      "H-026",
      "H-002",
-     "H-084",
-     "H-028",
-     "H-064",
+     "H-016",
      "H-065",
+     "H-076",
      "H-017",
-     "H-052",
      "H-046",
      "H-011",
+     "H-028",
+     "H-064",
+     "H-052",
      "H-032",
      "H-020",
      "H-044",
@@ -1329,45 +1329,45 @@
      "H-053",
      "H-094",
      "H-071",
-     "H-008",
      "H-048",
+     "H-008",
+     "H-096",
      "H-077",
      "H-047",
-     "H-096",
      "H-055",
      "H-022",
-     "H-014",
-     "H-031"
+     "H-031",
+     "H-024"
     ],
     "eliminated": [
-     "H-024",
+     "H-014",
      "H-091",
      "H-019",
      "H-095",
-     "H-088",
      "H-099",
-     "H-040",
      "H-068",
      "H-089",
-     "H-018",
      "H-060",
+     "H-018",
      "H-056",
      "H-033",
      "H-041",
+     "H-088",
      "H-090",
      "H-070",
-     "H-079",
      "H-012",
+     "H-079",
+     "H-040",
      "H-006",
      "H-035",
      "H-054",
      "H-030",
      "H-023",
      "H-069",
-     "H-004",
      "H-080",
      "H-009",
      "H-081",
+     "H-004",
      "H-092",
      "H-078",
      "H-043",
@@ -1400,35 +1400,35 @@
      "H-027",
      "H-003",
      "H-087",
-     "H-098",
      "H-015",
+     "H-098",
      "H-074",
      "H-086",
      "H-039",
-     "H-062",
      "H-051",
+     "H-062",
      "H-038",
      "H-058",
-     "H-100",
      "H-075",
      "H-063",
      "H-036",
      "H-072",
      "H-082",
-     "H-016",
-     "H-076",
+     "H-100",
+     "H-084",
      "H-026",
      "H-002",
-     "H-084",
-     "H-028"
+     "H-016",
+     "H-065",
+     "H-076"
     ],
     "eliminated": [
-     "H-064",
-     "H-065",
      "H-017",
-     "H-052",
      "H-046",
      "H-011",
+     "H-028",
+     "H-064",
+     "H-052",
      "H-032",
      "H-020",
      "H-044",
@@ -1439,15 +1439,15 @@
      "H-053",
      "H-094",
      "H-071",
-     "H-008",
      "H-048",
+     "H-008",
+     "H-096",
      "H-077",
      "H-047",
-     "H-096",
      "H-055",
      "H-022",
-     "H-014",
-     "H-031"
+     "H-031",
+     "H-024"
     ]
    },
    {
@@ -1458,29 +1458,29 @@
      "H-027",
      "H-003",
      "H-087",
-     "H-098",
      "H-015",
+     "H-098",
      "H-074",
      "H-086",
      "H-039",
-     "H-062",
      "H-051",
+     "H-062",
      "H-038"
     ],
     "eliminated": [
      "H-058",
-     "H-100",
      "H-075",
      "H-063",
      "H-036",
      "H-072",
      "H-082",
-     "H-016",
-     "H-076",
+     "H-100",
+     "H-084",
      "H-026",
      "H-002",
-     "H-084",
-     "H-028"
+     "H-016",
+     "H-065",
+     "H-076"
     ]
    },
    {
@@ -1491,15 +1491,15 @@
      "H-027",
      "H-003",
      "H-087",
-     "H-098",
-     "H-015"
+     "H-015",
+     "H-098"
     ],
     "eliminated": [
      "H-074",
      "H-086",
      "H-039",
-     "H-062",
      "H-051",
+     "H-062",
      "H-038"
     ]
    },
@@ -1513,8 +1513,8 @@
     ],
     "eliminated": [
      "H-087",
-     "H-098",
-     "H-015"
+     "H-015",
+     "H-098"
     ]
    }
   ],
@@ -1523,21 +1523,21 @@
     "id": "H-050",
     "name": "Peppy Marmot",
     "beat": "settlements-breach",
-    "score": 4.3068,
+    "score": 3.9755,
     "kind": "hunter"
    },
    {
     "id": "H-027",
     "name": "Slick Raccoon",
     "beat": "settlements-new",
-    "score": 3.4658,
+    "score": 3.627,
     "kind": "hunter"
    },
    {
     "id": "H-003",
     "name": "Lucky Mole",
     "beat": "settlements-new",
-    "score": 3.3233,
+    "score": 3.4779,
     "kind": "hunter"
    }
   ],
@@ -1546,7 +1546,7 @@
     "id": "H-050",
     "name": "Peppy Marmot",
     "beat": "settlements-breach",
-    "score": 4.3068,
+    "score": 3.9755,
     "kind": "hunter",
     "rank": 1
    },
@@ -1554,7 +1554,7 @@
     "id": "H-027",
     "name": "Slick Raccoon",
     "beat": "settlements-new",
-    "score": 3.4658,
+    "score": 3.627,
     "kind": "hunter",
     "rank": 2
    },
@@ -1562,7 +1562,7 @@
     "id": "H-003",
     "name": "Lucky Mole",
     "beat": "settlements-new",
-    "score": 3.3233,
+    "score": 3.4779,
     "kind": "hunter",
     "rank": 3
    },
@@ -1570,23 +1570,23 @@
     "id": "H-087",
     "name": "Bold Raccoon",
     "beat": "settlements-new",
-    "score": 3.3208,
+    "score": 3.4753,
     "kind": "hunter",
     "rank": 4
-   },
-   {
-    "id": "H-098",
-    "name": "Calm Beaver",
-    "beat": "settlements-breach",
-    "score": 3.2431,
-    "kind": "hunter",
-    "rank": 5
    },
    {
     "id": "H-015",
     "name": "Dusty Fox",
     "beat": "settlements-new",
-    "score": 3.1379,
+    "score": 3.2839,
+    "kind": "hunter",
+    "rank": 5
+   },
+   {
+    "id": "H-098",
+    "name": "Calm Beaver",
+    "beat": "settlements-breach",
+    "score": 2.9936,
     "kind": "hunter",
     "rank": 6
    },
@@ -1594,7 +1594,7 @@
     "id": "H-074",
     "name": "Wily Hawk",
     "beat": "settlements-breach",
-    "score": 2.9136,
+    "score": 2.6895,
     "kind": "hunter",
     "rank": 7
    },
@@ -1602,7 +1602,7 @@
     "id": "H-086",
     "name": "Bold Otter",
     "beat": "settlements-breach",
-    "score": 2.8095,
+    "score": 2.5933,
     "kind": "hunter",
     "rank": 8
    },
@@ -1610,23 +1610,23 @@
     "id": "H-039",
     "name": "Rusty Coyote",
     "beat": "settlements-new",
-    "score": 2.4652,
+    "score": 2.5798,
     "kind": "hunter",
     "rank": 9
-   },
-   {
-    "id": "H-062",
-    "name": "Sharp Badger",
-    "beat": "settlements-breach",
-    "score": 2.413,
-    "kind": "hunter",
-    "rank": 10
    },
    {
     "id": "H-051",
     "name": "Frugal Ferret",
     "beat": "settlements-new",
-    "score": 2.1907,
+    "score": 2.2926,
+    "kind": "hunter",
+    "rank": 10
+   },
+   {
+    "id": "H-062",
+    "name": "Sharp Badger",
+    "beat": "settlements-breach",
+    "score": 2.2274,
     "kind": "hunter",
     "rank": 11
    },
@@ -1634,7 +1634,7 @@
     "id": "H-038",
     "name": "Rusty Beaver",
     "beat": "settlements-breach",
-    "score": 1.688,
+    "score": 1.5582,
     "kind": "hunter",
     "rank": 12
    },
@@ -1647,44 +1647,36 @@
     "rank": 13
    },
    {
-    "id": "H-100",
-    "name": "Calm Marmot",
-    "beat": "bank-bonuses",
-    "score": 1.1225,
-    "kind": "hunter",
-    "rank": 14
-   },
-   {
     "id": "H-075",
     "name": "Wily Fox",
     "beat": "settlements-new",
-    "score": 1.1009,
+    "score": 1.1521,
     "kind": "hunter",
-    "rank": 15
+    "rank": 14
    },
    {
     "id": "H-063",
     "name": "Sharp Mole",
     "beat": "settlements-new",
-    "score": 0.9761,
+    "score": 1.0215,
     "kind": "hunter",
-    "rank": 16
+    "rank": 15
    },
    {
     "id": "H-036",
     "name": "Rusty Otter",
     "beat": "state-programs",
-    "score": 0.9484,
+    "score": 0.9873,
     "kind": "hunter",
-    "rank": 17
+    "rank": 16
    },
    {
     "id": "H-072",
     "name": "Wily Badger",
     "beat": "state-programs",
-    "score": 0.9113,
+    "score": 0.9488,
     "kind": "hunter",
-    "rank": 18
+    "rank": 17
    },
    {
     "id": "H-082",
@@ -1692,63 +1684,47 @@
     "beat": "warranty-claims",
     "score": 0.9094,
     "kind": "hunter",
+    "rank": 18
+   },
+   {
+    "id": "H-100",
+    "name": "Calm Marmot",
+    "beat": "bank-bonuses",
+    "score": 0.869,
+    "kind": "hunter",
     "rank": 19
-   },
-   {
-    "id": "H-016",
-    "name": "Dusty Otter",
-    "beat": "bank-bonuses",
-    "score": 0.8933,
-    "kind": "hunter",
-    "rank": 20
-   },
-   {
-    "id": "H-076",
-    "name": "Wily Otter",
-    "beat": "bank-bonuses",
-    "score": 0.8712,
-    "kind": "hunter",
-    "rank": 21
-   },
-   {
-    "id": "H-026",
-    "name": "Slick Otter",
-    "beat": "settlements-breach",
-    "score": 0.7551,
-    "kind": "hunter",
-    "rank": 22
-   },
-   {
-    "id": "H-002",
-    "name": "Lucky Badger",
-    "beat": "settlements-breach",
-    "score": 0.7523,
-    "kind": "hunter",
-    "rank": 23
    },
    {
     "id": "H-084",
     "name": "Bold Hawk",
     "beat": "state-programs",
-    "score": 0.686,
+    "score": 0.7142,
     "kind": "hunter",
-    "rank": 24
+    "rank": 20
    },
    {
-    "id": "H-028",
-    "name": "Slick Beaver",
-    "beat": "bank-bonuses",
-    "score": 0.6852,
+    "id": "H-026",
+    "name": "Slick Otter",
+    "beat": "settlements-breach",
+    "score": 0.697,
     "kind": "hunter",
-    "rank": 25
+    "rank": 21
    },
    {
-    "id": "H-064",
-    "name": "Sharp Hawk",
-    "beat": "bank-bonuses",
-    "score": 0.6829,
+    "id": "H-002",
+    "name": "Lucky Badger",
+    "beat": "settlements-breach",
+    "score": 0.6944,
     "kind": "hunter",
-    "rank": 26
+    "rank": 22
+   },
+   {
+    "id": "H-016",
+    "name": "Dusty Otter",
+    "beat": "bank-bonuses",
+    "score": 0.6916,
+    "kind": "hunter",
+    "rank": 23
    },
    {
     "id": "H-065",
@@ -1756,7 +1732,15 @@
     "beat": "unclaimed-property",
     "score": 0.6808,
     "kind": "hunter",
-    "rank": 27
+    "rank": 24
+   },
+   {
+    "id": "H-076",
+    "name": "Wily Otter",
+    "beat": "bank-bonuses",
+    "score": 0.6744,
+    "kind": "hunter",
+    "rank": 25
    },
    {
     "id": "H-017",
@@ -1764,15 +1748,7 @@
     "beat": "unclaimed-property",
     "score": 0.6627,
     "kind": "hunter",
-    "rank": 28
-   },
-   {
-    "id": "H-052",
-    "name": "Frugal Badger",
-    "beat": "bank-bonuses",
-    "score": 0.6155,
-    "kind": "hunter",
-    "rank": 29
+    "rank": 26
    },
    {
     "id": "H-046",
@@ -1780,13 +1756,37 @@
     "beat": "warranty-claims",
     "score": 0.5763,
     "kind": "hunter",
-    "rank": 30
+    "rank": 27
    },
    {
     "id": "H-011",
     "name": "Dusty Ferret",
     "beat": "employer-benefits",
     "score": 0.5508,
+    "kind": "hunter",
+    "rank": 28
+   },
+   {
+    "id": "H-028",
+    "name": "Slick Beaver",
+    "beat": "bank-bonuses",
+    "score": 0.5305,
+    "kind": "hunter",
+    "rank": 29
+   },
+   {
+    "id": "H-064",
+    "name": "Sharp Hawk",
+    "beat": "bank-bonuses",
+    "score": 0.5287,
+    "kind": "hunter",
+    "rank": 30
+   },
+   {
+    "id": "H-052",
+    "name": "Frugal Badger",
+    "beat": "bank-bonuses",
+    "score": 0.4765,
     "kind": "hunter",
     "rank": 31
    },
@@ -1871,20 +1871,28 @@
     "rank": 41
    },
    {
+    "id": "H-048",
+    "name": "Peppy Beaver",
+    "beat": "state-programs",
+    "score": 0.3573,
+    "kind": "hunter",
+    "rank": 42
+   },
+   {
     "id": "H-008",
     "name": "Lucky Beaver",
     "beat": "grocery-cashback-apps",
     "score": 0.3564,
     "kind": "hunter",
-    "rank": 42
+    "rank": 43
    },
    {
-    "id": "H-048",
-    "name": "Peppy Beaver",
+    "id": "H-096",
+    "name": "Calm Otter",
     "beat": "state-programs",
-    "score": 0.3432,
+    "score": 0.3369,
     "kind": "hunter",
-    "rank": 43
+    "rank": 44
    },
    {
     "id": "H-077",
@@ -1892,21 +1900,13 @@
     "beat": "unclaimed-property",
     "score": 0.3325,
     "kind": "hunter",
-    "rank": 44
+    "rank": 45
    },
    {
     "id": "H-047",
     "name": "Peppy Raccoon",
     "beat": "employer-benefits",
     "score": 0.3306,
-    "kind": "hunter",
-    "rank": 45
-   },
-   {
-    "id": "H-096",
-    "name": "Calm Otter",
-    "beat": "state-programs",
-    "score": 0.3236,
     "kind": "hunter",
     "rank": 46
    },
@@ -1927,26 +1927,26 @@
     "rank": 48
    },
    {
-    "id": "H-014",
-    "name": "Dusty Hawk",
-    "beat": "settlements-breach",
-    "score": 0.2859,
-    "kind": "hunter",
-    "rank": 49
-   },
-   {
     "id": "H-031",
     "name": "Rusty Ferret",
     "beat": "tax-credits",
     "score": 0.2761,
     "kind": "hunter",
-    "rank": 50
+    "rank": 49
    },
    {
     "id": "H-024",
     "name": "Slick Hawk",
     "beat": "state-programs",
-    "score": 0.2573,
+    "score": 0.2678,
+    "kind": "hunter",
+    "rank": 50
+   },
+   {
+    "id": "H-014",
+    "name": "Dusty Hawk",
+    "beat": "settlements-breach",
+    "score": 0.2639,
     "kind": "hunter",
     "rank": 51
    },
@@ -1975,28 +1975,12 @@
     "rank": 54
    },
    {
-    "id": "H-088",
-    "name": "Bold Beaver",
-    "beat": "bank-bonuses",
-    "score": 0.2325,
-    "kind": "hunter",
-    "rank": 55
-   },
-   {
     "id": "H-099",
     "name": "Calm Coyote",
     "beat": "settlements-new",
-    "score": 0.2259,
+    "score": 0.2364,
     "kind": "hunter",
-    "rank": 56
-   },
-   {
-    "id": "H-040",
-    "name": "Rusty Marmot",
-    "beat": "bank-bonuses",
-    "score": 0.2192,
-    "kind": "hunter",
-    "rank": 57
+    "rank": 55
    },
    {
     "id": "H-068",
@@ -2004,7 +1988,7 @@
     "beat": "grocery-cashback-apps",
     "score": 0.2192,
     "kind": "hunter",
-    "rank": 58
+    "rank": 56
    },
    {
     "id": "H-089",
@@ -2012,7 +1996,15 @@
     "beat": "unclaimed-property",
     "score": 0.2179,
     "kind": "hunter",
-    "rank": 59
+    "rank": 57
+   },
+   {
+    "id": "H-060",
+    "name": "Frugal Marmot",
+    "beat": "state-programs",
+    "score": 0.2065,
+    "kind": "hunter",
+    "rank": 58
    },
    {
     "id": "H-018",
@@ -2020,15 +2012,7 @@
     "beat": "utility-rebates",
     "score": 0.2048,
     "kind": "hunter",
-    "rank": 60
-   },
-   {
-    "id": "H-060",
-    "name": "Frugal Marmot",
-    "beat": "state-programs",
-    "score": 0.1983,
-    "kind": "hunter",
-    "rank": 61
+    "rank": 59
    },
    {
     "id": "H-056",
@@ -2036,7 +2020,7 @@
     "beat": "grocery-cashback-apps",
     "score": 0.1934,
     "kind": "hunter",
-    "rank": 62
+    "rank": 60
    },
    {
     "id": "H-033",
@@ -2044,7 +2028,7 @@
     "beat": "telecom-refunds",
     "score": 0.1871,
     "kind": "hunter",
-    "rank": 63
+    "rank": 61
    },
    {
     "id": "H-041",
@@ -2052,7 +2036,15 @@
     "beat": "unclaimed-property",
     "score": 0.1818,
     "kind": "hunter",
-    "rank": 64
+    "rank": 62
+   },
+   {
+    "id": "H-088",
+    "name": "Bold Beaver",
+    "beat": "bank-bonuses",
+    "score": 0.18,
+    "kind": "hunter",
+    "rank": 63
    },
    {
     "id": "H-090",
@@ -2060,13 +2052,21 @@
     "beat": "utility-rebates",
     "score": 0.1783,
     "kind": "hunter",
-    "rank": 65
+    "rank": 64
    },
    {
     "id": "H-070",
     "name": "Sharp Marmot",
     "beat": "warranty-claims",
     "score": 0.1781,
+    "kind": "hunter",
+    "rank": 65
+   },
+   {
+    "id": "H-012",
+    "name": "Dusty Badger",
+    "beat": "state-programs",
+    "score": 0.1775,
     "kind": "hunter",
     "rank": 66
    },
@@ -2079,10 +2079,10 @@
     "rank": 67
    },
    {
-    "id": "H-012",
-    "name": "Dusty Badger",
-    "beat": "state-programs",
-    "score": 0.1705,
+    "id": "H-040",
+    "name": "Rusty Marmot",
+    "beat": "bank-bonuses",
+    "score": 0.1697,
     "kind": "hunter",
     "rank": 68
    },
@@ -2135,20 +2135,12 @@
     "rank": 74
    },
    {
-    "id": "H-004",
-    "name": "Lucky Hawk",
-    "beat": "bank-bonuses",
-    "score": 0.111,
-    "kind": "hunter",
-    "rank": 75
-   },
-   {
     "id": "H-080",
     "name": "Wily Marmot",
     "beat": "grocery-cashback-apps",
     "score": 0.1106,
     "kind": "hunter",
-    "rank": 76
+    "rank": 75
    },
    {
     "id": "H-009",
@@ -2156,13 +2148,21 @@
     "beat": "telecom-refunds",
     "score": 0.098,
     "kind": "hunter",
-    "rank": 77
+    "rank": 76
    },
    {
     "id": "H-081",
     "name": "Bold Ferret",
     "beat": "telecom-refunds",
     "score": 0.0937,
+    "kind": "hunter",
+    "rank": 77
+   },
+   {
+    "id": "H-004",
+    "name": "Lucky Hawk",
+    "beat": "bank-bonuses",
+    "score": 0.086,
     "kind": "hunter",
     "rank": 78
    },
@@ -2375,37 +2375,37 @@
      "T2-024",
      "T2-096",
      "T2-036",
-     "T2-034",
      "T2-048",
      "T2-060",
+     "T2-034",
      "T2-022",
-     "T2-070",
      "T2-072",
+     "T2-070",
+     "T2-084",
      "T2-046",
      "T2-058",
-     "T2-084",
+     "T2-012",
      "T2-082",
      "T2-010",
-     "T2-012",
      "T2-094",
      "T2-028",
+     "T2-100",
      "T2-059",
      "T2-011",
-     "T2-100",
      "T2-095",
-     "T2-035",
      "T2-016",
-     "T2-023",
+     "T2-035",
      "T2-064",
      "T2-004",
      "T2-088",
+     "T2-023",
      "T2-080",
-     "T2-047",
      "T2-052",
-     "T2-083",
-     "T2-044",
+     "T2-047",
      "T2-076",
      "T2-040",
+     "T2-083",
+     "T2-044",
      "T2-008",
      "T2-071",
      "T2-020",
@@ -2487,37 +2487,37 @@
      "T2-024",
      "T2-096",
      "T2-036",
-     "T2-034",
      "T2-048",
      "T2-060",
+     "T2-034",
      "T2-022",
-     "T2-070",
      "T2-072",
+     "T2-070",
+     "T2-084",
      "T2-046",
      "T2-058",
-     "T2-084",
+     "T2-012",
      "T2-082",
      "T2-010",
-     "T2-012",
      "T2-094",
      "T2-028",
+     "T2-100",
      "T2-059",
      "T2-011",
-     "T2-100",
      "T2-095",
-     "T2-035",
      "T2-016",
-     "T2-023",
+     "T2-035",
      "T2-064",
      "T2-004",
      "T2-088",
+     "T2-023",
      "T2-080",
-     "T2-047",
      "T2-052",
-     "T2-083",
-     "T2-044",
+     "T2-047",
      "T2-076",
      "T2-040",
+     "T2-083",
+     "T2-044",
      "T2-008",
      "T2-071",
      "T2-020",
@@ -2594,21 +2594,21 @@
     "id": "T2-051",
     "name": "Apex Frugal Ferret",
     "beat": "settlements-new",
-    "score": 5.3658,
+    "score": 5.6153,
     "kind": "elite"
    },
    {
     "id": "T2-087",
     "name": "Apex Bold Raccoon",
     "beat": "settlements-new",
-    "score": 5.239,
+    "score": 5.4827,
     "kind": "elite"
    },
    {
     "id": "T2-015",
     "name": "Apex Dusty Fox",
     "beat": "settlements-new",
-    "score": 5.2325,
+    "score": 5.4759,
     "kind": "elite"
    }
   ],
@@ -2617,7 +2617,7 @@
     "id": "T2-051",
     "name": "Apex Frugal Ferret",
     "beat": "settlements-new",
-    "score": 5.3658,
+    "score": 5.6153,
     "kind": "elite",
     "rank": 1
    },
@@ -2625,7 +2625,7 @@
     "id": "T2-087",
     "name": "Apex Bold Raccoon",
     "beat": "settlements-new",
-    "score": 5.239,
+    "score": 5.4827,
     "kind": "elite",
     "rank": 2
    },
@@ -2633,7 +2633,7 @@
     "id": "T2-015",
     "name": "Apex Dusty Fox",
     "beat": "settlements-new",
-    "score": 5.2325,
+    "score": 5.4759,
     "kind": "elite",
     "rank": 3
    },
@@ -2641,7 +2641,7 @@
     "id": "T2-063",
     "name": "Apex Sharp Mole",
     "beat": "settlements-new",
-    "score": 5.1354,
+    "score": 5.3742,
     "kind": "elite",
     "rank": 4
    },
@@ -2649,7 +2649,7 @@
     "id": "T2-027",
     "name": "Apex Slick Raccoon",
     "beat": "settlements-new",
-    "score": 5.1063,
+    "score": 5.3438,
     "kind": "elite",
     "rank": 5
    },
@@ -2657,7 +2657,7 @@
     "id": "T2-075",
     "name": "Apex Wily Fox",
     "beat": "settlements-new",
-    "score": 5.0538,
+    "score": 5.2889,
     "kind": "elite",
     "rank": 6
    },
@@ -2665,7 +2665,7 @@
     "id": "T2-039",
     "name": "Apex Rusty Coyote",
     "beat": "settlements-new",
-    "score": 5.0248,
+    "score": 5.2585,
     "kind": "elite",
     "rank": 7
    },
@@ -2673,7 +2673,7 @@
     "id": "T2-099",
     "name": "Apex Calm Coyote",
     "beat": "settlements-new",
-    "score": 4.982,
+    "score": 5.2137,
     "kind": "elite",
     "rank": 8
    },
@@ -2681,7 +2681,7 @@
     "id": "T2-003",
     "name": "Apex Lucky Mole",
     "beat": "settlements-new",
-    "score": 4.8739,
+    "score": 5.1006,
     "kind": "elite",
     "rank": 9
    },
@@ -2689,7 +2689,7 @@
     "id": "T2-074",
     "name": "Apex Wily Hawk",
     "beat": "settlements-breach",
-    "score": 4.7845,
+    "score": 4.4165,
     "kind": "elite",
     "rank": 10
    },
@@ -2697,7 +2697,7 @@
     "id": "T2-002",
     "name": "Apex Lucky Badger",
     "beat": "settlements-breach",
-    "score": 4.6471,
+    "score": 4.2896,
     "kind": "elite",
     "rank": 11
    },
@@ -2705,7 +2705,7 @@
     "id": "T2-038",
     "name": "Apex Rusty Beaver",
     "beat": "settlements-breach",
-    "score": 4.5199,
+    "score": 4.1722,
     "kind": "elite",
     "rank": 12
    },
@@ -2713,7 +2713,7 @@
     "id": "T2-050",
     "name": "Apex Peppy Marmot",
     "beat": "settlements-breach",
-    "score": 4.461,
+    "score": 4.1178,
     "kind": "elite",
     "rank": 13
    },
@@ -2721,7 +2721,7 @@
     "id": "T2-098",
     "name": "Apex Calm Beaver",
     "beat": "settlements-breach",
-    "score": 4.4052,
+    "score": 4.0664,
     "kind": "elite",
     "rank": 14
    },
@@ -2729,7 +2729,7 @@
     "id": "H-050",
     "name": "Peppy Marmot",
     "beat": "settlements-breach",
-    "score": 4.3068,
+    "score": 3.9755,
     "kind": "seed",
     "rank": 15
    },
@@ -2737,7 +2737,7 @@
     "id": "T2-014",
     "name": "Apex Dusty Hawk",
     "beat": "settlements-breach",
-    "score": 4.2966,
+    "score": 3.9661,
     "kind": "elite",
     "rank": 16
    },
@@ -2745,7 +2745,7 @@
     "id": "T2-026",
     "name": "Apex Slick Otter",
     "beat": "settlements-breach",
-    "score": 4.2907,
+    "score": 3.9606,
     "kind": "elite",
     "rank": 17
    },
@@ -2753,7 +2753,7 @@
     "id": "T2-086",
     "name": "Apex Bold Otter",
     "beat": "settlements-breach",
-    "score": 4.1424,
+    "score": 3.8238,
     "kind": "elite",
     "rank": 18
    },
@@ -2761,7 +2761,7 @@
     "id": "T2-062",
     "name": "Apex Sharp Badger",
     "beat": "settlements-breach",
-    "score": 4.1251,
+    "score": 3.8078,
     "kind": "elite",
     "rank": 19
    },
@@ -2769,7 +2769,7 @@
     "id": "H-027",
     "name": "Slick Raccoon",
     "beat": "settlements-new",
-    "score": 3.4658,
+    "score": 3.627,
     "kind": "seed",
     "rank": 20
    },
@@ -2777,7 +2777,7 @@
     "id": "H-003",
     "name": "Lucky Mole",
     "beat": "settlements-new",
-    "score": 3.3233,
+    "score": 3.4779,
     "kind": "seed",
     "rank": 21
    },
@@ -2785,7 +2785,7 @@
     "id": "T2-024",
     "name": "Apex Slick Hawk",
     "beat": "state-programs",
-    "score": 1.5772,
+    "score": 1.642,
     "kind": "elite",
     "rank": 22
    },
@@ -2793,7 +2793,7 @@
     "id": "T2-096",
     "name": "Apex Calm Otter",
     "beat": "state-programs",
-    "score": 1.5299,
+    "score": 1.5928,
     "kind": "elite",
     "rank": 23
    },
@@ -2801,31 +2801,31 @@
     "id": "T2-036",
     "name": "Apex Rusty Otter",
     "beat": "state-programs",
-    "score": 1.5286,
+    "score": 1.5914,
     "kind": "elite",
     "rank": 24
+   },
+   {
+    "id": "T2-048",
+    "name": "Apex Peppy Beaver",
+    "beat": "state-programs",
+    "score": 1.5473,
+    "kind": "elite",
+    "rank": 25
+   },
+   {
+    "id": "T2-060",
+    "name": "Apex Frugal Marmot",
+    "beat": "state-programs",
+    "score": 1.5462,
+    "kind": "elite",
+    "rank": 26
    },
    {
     "id": "T2-034",
     "name": "Apex Rusty Hawk",
     "beat": "warranty-claims",
     "score": 1.4905,
-    "kind": "elite",
-    "rank": 25
-   },
-   {
-    "id": "T2-048",
-    "name": "Apex Peppy Beaver",
-    "beat": "state-programs",
-    "score": 1.4862,
-    "kind": "elite",
-    "rank": 26
-   },
-   {
-    "id": "T2-060",
-    "name": "Apex Frugal Marmot",
-    "beat": "state-programs",
-    "score": 1.4852,
     "kind": "elite",
     "rank": 27
    },
@@ -2838,20 +2838,28 @@
     "rank": 28
    },
    {
+    "id": "T2-072",
+    "name": "Apex Wily Badger",
+    "beat": "state-programs",
+    "score": 1.4444,
+    "kind": "elite",
+    "rank": 29
+   },
+   {
     "id": "T2-070",
     "name": "Apex Sharp Marmot",
     "beat": "warranty-claims",
     "score": 1.4046,
     "kind": "elite",
-    "rank": 29
+    "rank": 30
    },
    {
-    "id": "T2-072",
-    "name": "Apex Wily Badger",
+    "id": "T2-084",
+    "name": "Apex Bold Hawk",
     "beat": "state-programs",
-    "score": 1.3874,
+    "score": 1.3881,
     "kind": "elite",
-    "rank": 30
+    "rank": 31
    },
    {
     "id": "T2-046",
@@ -2859,7 +2867,7 @@
     "beat": "warranty-claims",
     "score": 1.3547,
     "kind": "elite",
-    "rank": 31
+    "rank": 32
    },
    {
     "id": "T2-058",
@@ -2867,15 +2875,15 @@
     "beat": "warranty-claims",
     "score": 1.3545,
     "kind": "elite",
-    "rank": 32
+    "rank": 33
    },
    {
-    "id": "T2-084",
-    "name": "Apex Bold Hawk",
+    "id": "T2-012",
+    "name": "Apex Dusty Badger",
     "beat": "state-programs",
-    "score": 1.3333,
+    "score": 1.3214,
     "kind": "elite",
-    "rank": 33
+    "rank": 34
    },
    {
     "id": "T2-082",
@@ -2883,21 +2891,13 @@
     "beat": "warranty-claims",
     "score": 1.3146,
     "kind": "elite",
-    "rank": 34
+    "rank": 35
    },
    {
     "id": "T2-010",
     "name": "Apex Lucky Marmot",
     "beat": "warranty-claims",
     "score": 1.2847,
-    "kind": "elite",
-    "rank": 35
-   },
-   {
-    "id": "T2-012",
-    "name": "Apex Dusty Badger",
-    "beat": "state-programs",
-    "score": 1.2693,
     "kind": "elite",
     "rank": 36
    },
@@ -2913,9 +2913,17 @@
     "id": "T2-028",
     "name": "Apex Slick Beaver",
     "beat": "bank-bonuses",
-    "score": 0.8531,
+    "score": 0.8782,
     "kind": "elite",
     "rank": 38
+   },
+   {
+    "id": "T2-100",
+    "name": "Apex Calm Marmot",
+    "beat": "bank-bonuses",
+    "score": 0.8317,
+    "kind": "elite",
+    "rank": 39
    },
    {
     "id": "T2-059",
@@ -2923,21 +2931,13 @@
     "beat": "employer-benefits",
     "score": 0.8148,
     "kind": "elite",
-    "rank": 39
+    "rank": 40
    },
    {
     "id": "T2-011",
     "name": "Apex Dusty Ferret",
     "beat": "employer-benefits",
     "score": 0.8132,
-    "kind": "elite",
-    "rank": 40
-   },
-   {
-    "id": "T2-100",
-    "name": "Apex Calm Marmot",
-    "beat": "bank-bonuses",
-    "score": 0.8079,
     "kind": "elite",
     "rank": 41
    },
@@ -2950,50 +2950,50 @@
     "rank": 42
    },
    {
+    "id": "T2-016",
+    "name": "Apex Dusty Otter",
+    "beat": "bank-bonuses",
+    "score": 0.8039,
+    "kind": "elite",
+    "rank": 43
+   },
+   {
     "id": "T2-035",
     "name": "Apex Rusty Fox",
     "beat": "employer-benefits",
     "score": 0.8018,
     "kind": "elite",
-    "rank": 43
+    "rank": 44
    },
    {
-    "id": "T2-016",
-    "name": "Apex Dusty Otter",
+    "id": "T2-064",
+    "name": "Apex Sharp Hawk",
     "beat": "bank-bonuses",
-    "score": 0.7809,
+    "score": 0.7997,
     "kind": "elite",
-    "rank": 44
+    "rank": 45
+   },
+   {
+    "id": "T2-004",
+    "name": "Apex Lucky Hawk",
+    "beat": "bank-bonuses",
+    "score": 0.7977,
+    "kind": "elite",
+    "rank": 46
+   },
+   {
+    "id": "T2-088",
+    "name": "Apex Bold Beaver",
+    "beat": "bank-bonuses",
+    "score": 0.7788,
+    "kind": "elite",
+    "rank": 47
    },
    {
     "id": "T2-023",
     "name": "Apex Slick Mole",
     "beat": "employer-benefits",
     "score": 0.7769,
-    "kind": "elite",
-    "rank": 45
-   },
-   {
-    "id": "T2-064",
-    "name": "Apex Sharp Hawk",
-    "beat": "bank-bonuses",
-    "score": 0.7768,
-    "kind": "elite",
-    "rank": 46
-   },
-   {
-    "id": "T2-004",
-    "name": "Apex Lucky Hawk",
-    "beat": "bank-bonuses",
-    "score": 0.7749,
-    "kind": "elite",
-    "rank": 47
-   },
-   {
-    "id": "T2-088",
-    "name": "Apex Bold Beaver",
-    "beat": "bank-bonuses",
-    "score": 0.7565,
     "kind": "elite",
     "rank": 48
    },
@@ -3006,20 +3006,36 @@
     "rank": 49
    },
    {
+    "id": "T2-052",
+    "name": "Apex Frugal Badger",
+    "beat": "bank-bonuses",
+    "score": 0.7444,
+    "kind": "elite",
+    "rank": 50
+   },
+   {
     "id": "T2-047",
     "name": "Apex Peppy Raccoon",
     "beat": "employer-benefits",
     "score": 0.7364,
     "kind": "elite",
-    "rank": 50
+    "rank": 51
    },
    {
-    "id": "T2-052",
-    "name": "Apex Frugal Badger",
+    "id": "T2-076",
+    "name": "Apex Wily Otter",
     "beat": "bank-bonuses",
-    "score": 0.7231,
+    "score": 0.7302,
     "kind": "elite",
-    "rank": 51
+    "rank": 52
+   },
+   {
+    "id": "T2-040",
+    "name": "Apex Rusty Marmot",
+    "beat": "bank-bonuses",
+    "score": 0.7275,
+    "kind": "elite",
+    "rank": 53
    },
    {
     "id": "T2-083",
@@ -3027,29 +3043,13 @@
     "beat": "employer-benefits",
     "score": 0.7164,
     "kind": "elite",
-    "rank": 52
+    "rank": 54
    },
    {
     "id": "T2-044",
     "name": "Apex Peppy Hawk",
     "beat": "grocery-cashback-apps",
     "score": 0.7156,
-    "kind": "elite",
-    "rank": 53
-   },
-   {
-    "id": "T2-076",
-    "name": "Apex Wily Otter",
-    "beat": "bank-bonuses",
-    "score": 0.7094,
-    "kind": "elite",
-    "rank": 54
-   },
-   {
-    "id": "T2-040",
-    "name": "Apex Rusty Marmot",
-    "beat": "bank-bonuses",
-    "score": 0.7067,
     "kind": "elite",
     "rank": 55
    },
@@ -3453,12 +3453,12 @@
      "T2-015",
      "T3-015",
      "T3-063",
-     "T3-014",
      "T3-027",
      "T3-039",
      "T3-003",
      "T3-099",
      "T3-087",
+     "T3-014",
      "T3-026",
      "T3-074",
      "T3-038",
@@ -3470,20 +3470,20 @@
      "T3-034",
      "T3-084",
      "T3-096",
-     "T3-022",
      "T3-036",
-     "T3-082",
      "T3-060",
      "T3-012",
-     "T3-070",
+     "T3-022",
+     "T3-082",
      "T3-072",
      "T3-048",
+     "T3-070",
+     "T3-024",
      "T3-058",
      "T3-094",
      "T3-010",
-     "T3-052",
-     "T3-024",
      "T3-046",
+     "T3-052",
      "T3-004",
      "T3-076",
      "T3-100",
@@ -3563,14 +3563,14 @@
      "T2-015",
      "T3-015",
      "T3-063",
-     "T3-014",
      "T3-027",
      "T3-039",
      "T3-003",
-     "T3-099"
+     "T3-099",
+     "T3-087"
     ],
     "eliminated": [
-     "T3-087",
+     "T3-014",
      "T3-026",
      "T3-074",
      "T3-038",
@@ -3582,20 +3582,20 @@
      "T3-034",
      "T3-084",
      "T3-096",
-     "T3-022",
      "T3-036",
-     "T3-082",
      "T3-060",
      "T3-012",
-     "T3-070",
+     "T3-022",
+     "T3-082",
      "T3-072",
      "T3-048",
+     "T3-070",
+     "T3-024",
      "T3-058",
      "T3-094",
      "T3-010",
-     "T3-052",
-     "T3-024",
      "T3-046",
+     "T3-052",
      "T3-004",
      "T3-076",
      "T3-100",
@@ -3676,11 +3676,11 @@
      "T2-015",
      "T3-015",
      "T3-063",
-     "T3-014",
      "T3-027",
      "T3-039",
      "T3-003",
-     "T3-099"
+     "T3-099",
+     "T3-087"
     ]
    }
   ],
@@ -3689,21 +3689,21 @@
     "id": "T3-051",
     "name": "Prime Frugal Ferret",
     "beat": "settlements-new",
-    "score": 5.5097,
+    "score": 5.7659,
     "kind": "elite"
    },
    {
     "id": "T3-075",
     "name": "Prime Wily Fox",
     "beat": "settlements-new",
-    "score": 5.4105,
+    "score": 5.6622,
     "kind": "elite"
    },
    {
     "id": "T2-051",
     "name": "Apex Frugal Ferret",
     "beat": "settlements-new",
-    "score": 5.3658,
+    "score": 5.6153,
     "kind": "seed"
    }
   ],
@@ -3712,7 +3712,7 @@
     "id": "T3-051",
     "name": "Prime Frugal Ferret",
     "beat": "settlements-new",
-    "score": 5.5097,
+    "score": 5.7659,
     "kind": "elite",
     "rank": 1
    },
@@ -3720,7 +3720,7 @@
     "id": "T3-075",
     "name": "Prime Wily Fox",
     "beat": "settlements-new",
-    "score": 5.4105,
+    "score": 5.6622,
     "kind": "elite",
     "rank": 2
    },
@@ -3728,7 +3728,7 @@
     "id": "T2-051",
     "name": "Apex Frugal Ferret",
     "beat": "settlements-new",
-    "score": 5.3658,
+    "score": 5.6153,
     "kind": "seed",
     "rank": 3
    },
@@ -3736,7 +3736,7 @@
     "id": "T2-087",
     "name": "Apex Bold Raccoon",
     "beat": "settlements-new",
-    "score": 5.239,
+    "score": 5.4827,
     "kind": "seed",
     "rank": 4
    },
@@ -3744,7 +3744,7 @@
     "id": "T2-015",
     "name": "Apex Dusty Fox",
     "beat": "settlements-new",
-    "score": 5.2325,
+    "score": 5.4759,
     "kind": "seed",
     "rank": 5
    },
@@ -3752,7 +3752,7 @@
     "id": "T3-015",
     "name": "Prime Dusty Fox",
     "beat": "settlements-new",
-    "score": 5.0948,
+    "score": 5.3318,
     "kind": "elite",
     "rank": 6
    },
@@ -3760,55 +3760,55 @@
     "id": "T3-063",
     "name": "Prime Sharp Mole",
     "beat": "settlements-new",
-    "score": 5.0624,
+    "score": 5.2978,
     "kind": "elite",
     "rank": 7
-   },
-   {
-    "id": "T3-014",
-    "name": "Prime Dusty Hawk",
-    "beat": "settlements-breach",
-    "score": 5.0058,
-    "kind": "elite",
-    "rank": 8
    },
    {
     "id": "T3-027",
     "name": "Prime Slick Raccoon",
     "beat": "settlements-new",
-    "score": 4.9874,
+    "score": 5.2194,
     "kind": "elite",
-    "rank": 9
+    "rank": 8
    },
    {
     "id": "T3-039",
     "name": "Prime Rusty Coyote",
     "beat": "settlements-new",
-    "score": 4.9521,
+    "score": 5.1824,
     "kind": "elite",
-    "rank": 10
+    "rank": 9
    },
    {
     "id": "T3-003",
     "name": "Prime Lucky Mole",
     "beat": "settlements-new",
-    "score": 4.7088,
+    "score": 4.9278,
     "kind": "elite",
-    "rank": 11
+    "rank": 10
    },
    {
     "id": "T3-099",
     "name": "Prime Calm Coyote",
     "beat": "settlements-new",
-    "score": 4.6625,
+    "score": 4.8794,
     "kind": "elite",
-    "rank": 12
+    "rank": 11
    },
    {
     "id": "T3-087",
     "name": "Prime Bold Raccoon",
     "beat": "settlements-new",
-    "score": 4.6326,
+    "score": 4.848,
+    "kind": "elite",
+    "rank": 12
+   },
+   {
+    "id": "T3-014",
+    "name": "Prime Dusty Hawk",
+    "beat": "settlements-breach",
+    "score": 4.6207,
     "kind": "elite",
     "rank": 13
    },
@@ -3816,7 +3816,7 @@
     "id": "T3-026",
     "name": "Prime Slick Otter",
     "beat": "settlements-breach",
-    "score": 4.5445,
+    "score": 4.1949,
     "kind": "elite",
     "rank": 14
    },
@@ -3824,7 +3824,7 @@
     "id": "T3-074",
     "name": "Prime Wily Hawk",
     "beat": "settlements-breach",
-    "score": 4.5355,
+    "score": 4.1866,
     "kind": "elite",
     "rank": 15
    },
@@ -3832,7 +3832,7 @@
     "id": "T3-038",
     "name": "Prime Rusty Beaver",
     "beat": "settlements-breach",
-    "score": 4.458,
+    "score": 4.115,
     "kind": "elite",
     "rank": 16
    },
@@ -3840,7 +3840,7 @@
     "id": "T3-086",
     "name": "Prime Bold Otter",
     "beat": "settlements-breach",
-    "score": 4.4428,
+    "score": 4.101,
     "kind": "elite",
     "rank": 17
    },
@@ -3848,7 +3848,7 @@
     "id": "T3-002",
     "name": "Prime Lucky Badger",
     "beat": "settlements-breach",
-    "score": 4.4145,
+    "score": 4.0749,
     "kind": "elite",
     "rank": 18
    },
@@ -3856,7 +3856,7 @@
     "id": "T3-098",
     "name": "Prime Calm Beaver",
     "beat": "settlements-breach",
-    "score": 4.3532,
+    "score": 4.0183,
     "kind": "elite",
     "rank": 19
    },
@@ -3864,7 +3864,7 @@
     "id": "T3-062",
     "name": "Prime Sharp Badger",
     "beat": "settlements-breach",
-    "score": 4.2749,
+    "score": 3.9461,
     "kind": "elite",
     "rank": 20
    },
@@ -3872,7 +3872,7 @@
     "id": "T3-050",
     "name": "Prime Peppy Marmot",
     "beat": "settlements-breach",
-    "score": 4.0723,
+    "score": 3.759,
     "kind": "elite",
     "rank": 21
    },
@@ -3888,7 +3888,7 @@
     "id": "T3-084",
     "name": "Prime Bold Hawk",
     "beat": "state-programs",
-    "score": 1.4583,
+    "score": 1.5182,
     "kind": "elite",
     "rank": 23
    },
@@ -3896,9 +3896,33 @@
     "id": "T3-096",
     "name": "Prime Calm Otter",
     "beat": "state-programs",
-    "score": 1.4559,
+    "score": 1.5157,
     "kind": "elite",
     "rank": 24
+   },
+   {
+    "id": "T3-036",
+    "name": "Prime Rusty Otter",
+    "beat": "state-programs",
+    "score": 1.5122,
+    "kind": "elite",
+    "rank": 25
+   },
+   {
+    "id": "T3-060",
+    "name": "Prime Frugal Marmot",
+    "beat": "state-programs",
+    "score": 1.5004,
+    "kind": "elite",
+    "rank": 26
+   },
+   {
+    "id": "T3-012",
+    "name": "Prime Dusty Badger",
+    "beat": "state-programs",
+    "score": 1.4556,
+    "kind": "elite",
+    "rank": 27
    },
    {
     "id": "T3-022",
@@ -3906,15 +3930,7 @@
     "beat": "warranty-claims",
     "score": 1.4546,
     "kind": "elite",
-    "rank": 25
-   },
-   {
-    "id": "T3-036",
-    "name": "Prime Rusty Otter",
-    "beat": "state-programs",
-    "score": 1.4525,
-    "kind": "elite",
-    "rank": 26
+    "rank": 28
    },
    {
     "id": "T3-082",
@@ -3922,23 +3938,23 @@
     "beat": "warranty-claims",
     "score": 1.4519,
     "kind": "elite",
-    "rank": 27
-   },
-   {
-    "id": "T3-060",
-    "name": "Prime Frugal Marmot",
-    "beat": "state-programs",
-    "score": 1.4412,
-    "kind": "elite",
-    "rank": 28
-   },
-   {
-    "id": "T3-012",
-    "name": "Prime Dusty Badger",
-    "beat": "state-programs",
-    "score": 1.3982,
-    "kind": "elite",
     "rank": 29
+   },
+   {
+    "id": "T3-072",
+    "name": "Prime Wily Badger",
+    "beat": "state-programs",
+    "score": 1.424,
+    "kind": "elite",
+    "rank": 30
+   },
+   {
+    "id": "T3-048",
+    "name": "Prime Peppy Beaver",
+    "beat": "state-programs",
+    "score": 1.4074,
+    "kind": "elite",
+    "rank": 31
    },
    {
     "id": "T3-070",
@@ -3946,23 +3962,15 @@
     "beat": "warranty-claims",
     "score": 1.3842,
     "kind": "elite",
-    "rank": 30
-   },
-   {
-    "id": "T3-072",
-    "name": "Prime Wily Badger",
-    "beat": "state-programs",
-    "score": 1.3678,
-    "kind": "elite",
-    "rank": 31
-   },
-   {
-    "id": "T3-048",
-    "name": "Prime Peppy Beaver",
-    "beat": "state-programs",
-    "score": 1.3518,
-    "kind": "elite",
     "rank": 32
+   },
+   {
+    "id": "T3-024",
+    "name": "Prime Slick Hawk",
+    "beat": "state-programs",
+    "score": 1.3444,
+    "kind": "elite",
+    "rank": 33
    },
    {
     "id": "T3-058",
@@ -3970,7 +3978,7 @@
     "beat": "warranty-claims",
     "score": 1.3404,
     "kind": "elite",
-    "rank": 33
+    "rank": 34
    },
    {
     "id": "T3-094",
@@ -3978,7 +3986,7 @@
     "beat": "warranty-claims",
     "score": 1.3246,
     "kind": "elite",
-    "rank": 34
+    "rank": 35
    },
    {
     "id": "T3-010",
@@ -3986,23 +3994,7 @@
     "beat": "warranty-claims",
     "score": 1.2987,
     "kind": "elite",
-    "rank": 35
-   },
-   {
-    "id": "T3-052",
-    "name": "Prime Frugal Badger",
-    "beat": "bank-bonuses",
-    "score": 1.295,
-    "kind": "elite",
     "rank": 36
-   },
-   {
-    "id": "T3-024",
-    "name": "Prime Slick Hawk",
-    "beat": "state-programs",
-    "score": 1.2914,
-    "kind": "elite",
-    "rank": 37
    },
    {
     "id": "T3-046",
@@ -4010,13 +4002,21 @@
     "beat": "warranty-claims",
     "score": 1.2763,
     "kind": "elite",
+    "rank": 37
+   },
+   {
+    "id": "T3-052",
+    "name": "Prime Frugal Badger",
+    "beat": "bank-bonuses",
+    "score": 1.0026,
+    "kind": "elite",
     "rank": 38
    },
    {
     "id": "T3-004",
     "name": "Prime Lucky Hawk",
     "beat": "bank-bonuses",
-    "score": 1.2724,
+    "score": 0.9851,
     "kind": "elite",
     "rank": 39
    },
@@ -4024,7 +4024,7 @@
     "id": "T3-076",
     "name": "Prime Wily Otter",
     "beat": "bank-bonuses",
-    "score": 1.26,
+    "score": 0.9755,
     "kind": "elite",
     "rank": 40
    },
@@ -4032,7 +4032,7 @@
     "id": "T3-100",
     "name": "Prime Calm Marmot",
     "beat": "bank-bonuses",
-    "score": 1.2489,
+    "score": 0.9669,
     "kind": "elite",
     "rank": 41
    },
@@ -4040,7 +4040,7 @@
     "id": "T3-028",
     "name": "Prime Slick Beaver",
     "beat": "bank-bonuses",
-    "score": 1.2237,
+    "score": 0.9474,
     "kind": "elite",
     "rank": 42
    },
@@ -4048,7 +4048,7 @@
     "id": "T3-064",
     "name": "Prime Sharp Hawk",
     "beat": "bank-bonuses",
-    "score": 1.2067,
+    "score": 0.9342,
     "kind": "elite",
     "rank": 43
    },
@@ -4056,7 +4056,7 @@
     "id": "T3-040",
     "name": "Prime Rusty Marmot",
     "beat": "bank-bonuses",
-    "score": 1.1962,
+    "score": 0.9261,
     "kind": "elite",
     "rank": 44
    },
@@ -4064,7 +4064,7 @@
     "id": "T3-016",
     "name": "Prime Dusty Otter",
     "beat": "bank-bonuses",
-    "score": 1.1722,
+    "score": 0.9075,
     "kind": "elite",
     "rank": 45
    },
@@ -4072,7 +4072,7 @@
     "id": "T3-088",
     "name": "Prime Bold Beaver",
     "beat": "bank-bonuses",
-    "score": 1.1473,
+    "score": 0.8882,
     "kind": "elite",
     "rank": 46
    },
