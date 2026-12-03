@@ -1253,7 +1253,8 @@
    "title": "Starbucks $325K COBRA notice settlement",
    "value_desc": "Equal share of $325K fund (admin costs ~$75K deducted first); court notice estimates ~$30 (25% claim rate) or ~$74 (10% claim rate)",
    "verified": "2026-10-15",
-   "verification": "primary"
+   "verification": "primary",
+   "status": "expired"
   },
   {
    "beat": "settlements-new",
@@ -1394,7 +1395,8 @@
    "title": "Ohio BMV specialty military license plate fee refund",
    "value_desc": "Full refund of plate purchase price + sales tax paid per qualifying plate (average refund ~$60 per BMV; varies by local fees)",
    "verification": "primary",
-   "verified": "2026-10-16"
+   "verified": "2026-10-16",
+   "status": "expired"
   },
   {
    "beat": "bank-bonuses",
