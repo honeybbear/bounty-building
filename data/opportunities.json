@@ -1898,7 +1898,8 @@
    "title": "Assa Abloy $395K Washington job postings settlement",
    "value_desc": "Equal share, est. $1,588 each (capped at $5,000)",
    "verification": "secondary",
-   "verified": "2026-10-22"
+   "verified": "2026-10-22",
+   "status": "expired"
   },
   {
    "beat": "settlements-new",
@@ -1913,7 +1914,8 @@
    "title": "Belcan $1.65M Washington job postings settlement",
    "value_desc": "Equal share, est. $1,292.77 each (fund $1.1M-$1.65M by participation)",
    "verification": "secondary",
-   "verified": "2026-10-22"
+   "verified": "2026-10-22",
+   "status": "expired"
   },
   {
    "beat": "settlements-new",
