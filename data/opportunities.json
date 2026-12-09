@@ -990,7 +990,8 @@
    "proof_required": "notice-id",
    "verified": "2026-10-11",
    "verification": "secondary",
-   "source_note": "Verified 2026-10-11 via claimhub24.com + classaction.org + claimdepot.com + topclassactions.com + eosguidehub.com; McGrath v. Suffolk County, N.Y. Sup. Ct. Suffolk County Index No. 608155/2016; admin Kroll; final hearing Dec 8, 2026; proposed settlement, payments only after final approval + appeals"
+   "source_note": "Verified 2026-10-11 via claimhub24.com + classaction.org + claimdepot.com + topclassactions.com + eosguidehub.com; McGrath v. Suffolk County, N.Y. Sup. Ct. Suffolk County Index No. 608155/2016; admin Kroll; final hearing Dec 8, 2026; proposed settlement, payments only after final approval + appeals",
+   "status": "expired"
   },
   {
    "id": "amazon-return-policy-2026",
@@ -1587,7 +1588,8 @@
    "title": "Brockton Neighborhood Health Center data breach settlement",
    "value_desc": "Up to $50 alt cash (no docs; paid last from fund, most pro-rata-exposed) or up to $2,500 documented losses + lost time (3 hrs @ $30); 3-yr one-bureau monitoring + $1M insurance; single $825K cap",
    "verification": "secondary",
-   "verified": "2026-10-18"
+   "verified": "2026-10-18",
+   "status": "expired"
   },
   {
    "beat": "settlements-breach",
@@ -2286,7 +2288,8 @@
    "title": "STV $415K Washington job postings settlement",
    "value_desc": "Est. $1,592.71 equal share (capped at $5,000; fund $281,211.87-$415,000 by participation)",
    "verification": "primary",
-   "verified": "2026-10-28"
+   "verified": "2026-10-28",
+   "status": "expired"
   },
   {
    "beat": "settlements-new",
