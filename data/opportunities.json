@@ -678,7 +678,8 @@
    "proof_required": "records",
    "verified": "2026-10-09",
    "verification": "secondary",
-   "source_note": "Verified 2026-10-09 via claimdepot.com (updated 2026-10-08) + Bloomberg Law + Fox News + topclassactions.com: preliminary approval by Judge Debra Squires-Lee (Suffolk Superior Court); official site harvardmorguesettlement.com; objection deadline Nov 16, 2026; final hearing Dec 9, 2026; mail or online claim (LoginID/PIN from notice) with gov ID + relationship docs."
+   "source_note": "Verified 2026-10-09 via claimdepot.com (updated 2026-10-08) + Bloomberg Law + Fox News + topclassactions.com: preliminary approval by Judge Debra Squires-Lee (Suffolk Superior Court); official site harvardmorguesettlement.com; objection deadline Nov 16, 2026; final hearing Dec 9, 2026; mail or online claim (LoginID/PIN from notice) with gov ID + relationship docs.",
+   "status": "expired"
   },
   {
    "id": "uop-pixel-2026",
@@ -1069,7 +1070,8 @@
    "proof_required": "notice-id",
    "verified": "2026-10-12",
    "verification": "secondary",
-   "source_note": "Verified 2026-10-12 via openclassactions.com (linked official site indegenetcpasettlement.com) + claimdepot.com + claimhub24.com; Progressive Health and Rehab Corp. v. Indegene, Inc., 1:20-cv-10106-ESK-AMD, D.N.J.; prelim approval Aug 2026, admin Analytics Consulting LLC; final approval hearing Jan 12, 2027"
+   "source_note": "Verified 2026-10-12 via openclassactions.com (linked official site indegenetcpasettlement.com) + claimdepot.com + claimhub24.com; Progressive Health and Rehab Corp. v. Indegene, Inc., 1:20-cv-10106-ESK-AMD, D.N.J.; prelim approval Aug 2026, admin Analytics Consulting LLC; final approval hearing Jan 12, 2027",
+   "status": "expired"
   },
   {
    "beat": "settlements-breach",

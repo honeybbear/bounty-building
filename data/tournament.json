@@ -1,12 +1,12 @@
 {
- "run_date": "2026-12-09",
+ "run_date": "2026-12-10",
  "seed": 42,
  "banned_beats": [
   "settlements-no-proof"
  ],
  "opportunity_count": 153,
  "scorable_opportunity_count": 148,
- "active_opportunity_count": 64,
+ "active_opportunity_count": 62,
  "rounds": [
   {
    "round": 1,
@@ -31,9 +31,9 @@
     "H-072",
     "H-100",
     "H-082",
-    "H-016",
     "H-026",
     "H-002",
+    "H-016",
     "H-076",
     "H-084",
     "H-065",
@@ -138,9 +138,9 @@
     "H-072",
     "H-100",
     "H-082",
-    "H-016",
     "H-026",
     "H-002",
+    "H-016",
     "H-076",
     "H-084",
     "H-065",
@@ -246,9 +246,9 @@
     "H-072",
     "H-100",
     "H-082",
-    "H-016",
     "H-026",
     "H-002",
+    "H-016",
     "H-076",
     "H-084",
     "H-065"
@@ -306,9 +306,9 @@
     "H-072",
     "H-100",
     "H-082",
-    "H-016",
     "H-026",
     "H-002",
+    "H-016",
     "H-076",
     "H-084",
     "H-065"
@@ -354,7 +354,7 @@
    "id": "H-050",
    "name": "Peppy Marmot",
    "beat": "settlements-breach",
-   "score": 4.1964,
+   "score": 4.3068,
    "kind": "hunter"
   },
   {
@@ -377,7 +377,7 @@
    "id": "H-050",
    "name": "Peppy Marmot",
    "beat": "settlements-breach",
-   "score": 4.1964,
+   "score": 4.3068,
    "kind": "hunter",
    "rank": 1
   },
@@ -409,7 +409,7 @@
    "id": "H-098",
    "name": "Calm Beaver",
    "beat": "settlements-breach",
-   "score": 3.1599,
+   "score": 3.2431,
    "kind": "hunter",
    "rank": 5
   },
@@ -425,7 +425,7 @@
    "id": "H-074",
    "name": "Wily Hawk",
    "beat": "settlements-breach",
-   "score": 2.8389,
+   "score": 2.9136,
    "kind": "hunter",
    "rank": 7
   },
@@ -433,7 +433,7 @@
    "id": "H-086",
    "name": "Bold Otter",
    "beat": "settlements-breach",
-   "score": 2.7374,
+   "score": 2.8095,
    "kind": "hunter",
    "rank": 8
   },
@@ -449,7 +449,7 @@
    "id": "H-062",
    "name": "Sharp Badger",
    "beat": "settlements-breach",
-   "score": 2.3511,
+   "score": 2.413,
    "kind": "hunter",
    "rank": 10
   },
@@ -465,7 +465,7 @@
    "id": "H-038",
    "name": "Rusty Beaver",
    "beat": "settlements-breach",
-   "score": 1.6447,
+   "score": 1.688,
    "kind": "hunter",
    "rank": 12
   },
@@ -526,26 +526,26 @@
    "rank": 19
   },
   {
-   "id": "H-016",
-   "name": "Dusty Otter",
-   "beat": "bank-bonuses",
-   "score": 0.7434,
-   "kind": "hunter",
-   "rank": 20
-  },
-  {
    "id": "H-026",
    "name": "Slick Otter",
    "beat": "settlements-breach",
-   "score": 0.7358,
+   "score": 0.7551,
    "kind": "hunter",
-   "rank": 21
+   "rank": 20
   },
   {
    "id": "H-002",
    "name": "Lucky Badger",
    "beat": "settlements-breach",
-   "score": 0.733,
+   "score": 0.7523,
+   "kind": "hunter",
+   "rank": 21
+  },
+  {
+   "id": "H-016",
+   "name": "Dusty Otter",
+   "beat": "bank-bonuses",
+   "score": 0.7434,
    "kind": "hunter",
    "rank": 22
   },
@@ -761,7 +761,7 @@
    "id": "H-014",
    "name": "Dusty Hawk",
    "beat": "settlements-breach",
-   "score": 0.2786,
+   "score": 0.2859,
    "kind": "hunter",
    "rank": 49
   },
@@ -1200,9 +1200,9 @@
      "H-072",
      "H-100",
      "H-082",
-     "H-016",
      "H-026",
      "H-002",
+     "H-016",
      "H-076",
      "H-084",
      "H-065",
@@ -1307,9 +1307,9 @@
      "H-072",
      "H-100",
      "H-082",
-     "H-016",
      "H-026",
      "H-002",
+     "H-016",
      "H-076",
      "H-084",
      "H-065",
@@ -1415,9 +1415,9 @@
      "H-072",
      "H-100",
      "H-082",
-     "H-016",
      "H-026",
      "H-002",
+     "H-016",
      "H-076",
      "H-084",
      "H-065"
@@ -1475,9 +1475,9 @@
      "H-072",
      "H-100",
      "H-082",
-     "H-016",
      "H-026",
      "H-002",
+     "H-016",
      "H-076",
      "H-084",
      "H-065"
@@ -1523,7 +1523,7 @@
     "id": "H-050",
     "name": "Peppy Marmot",
     "beat": "settlements-breach",
-    "score": 4.1964,
+    "score": 4.3068,
     "kind": "hunter"
    },
    {
@@ -1546,7 +1546,7 @@
     "id": "H-050",
     "name": "Peppy Marmot",
     "beat": "settlements-breach",
-    "score": 4.1964,
+    "score": 4.3068,
     "kind": "hunter",
     "rank": 1
    },
@@ -1578,7 +1578,7 @@
     "id": "H-098",
     "name": "Calm Beaver",
     "beat": "settlements-breach",
-    "score": 3.1599,
+    "score": 3.2431,
     "kind": "hunter",
     "rank": 5
    },
@@ -1594,7 +1594,7 @@
     "id": "H-074",
     "name": "Wily Hawk",
     "beat": "settlements-breach",
-    "score": 2.8389,
+    "score": 2.9136,
     "kind": "hunter",
     "rank": 7
    },
@@ -1602,7 +1602,7 @@
     "id": "H-086",
     "name": "Bold Otter",
     "beat": "settlements-breach",
-    "score": 2.7374,
+    "score": 2.8095,
     "kind": "hunter",
     "rank": 8
    },
@@ -1618,7 +1618,7 @@
     "id": "H-062",
     "name": "Sharp Badger",
     "beat": "settlements-breach",
-    "score": 2.3511,
+    "score": 2.413,
     "kind": "hunter",
     "rank": 10
    },
@@ -1634,7 +1634,7 @@
     "id": "H-038",
     "name": "Rusty Beaver",
     "beat": "settlements-breach",
-    "score": 1.6447,
+    "score": 1.688,
     "kind": "hunter",
     "rank": 12
    },
@@ -1695,26 +1695,26 @@
     "rank": 19
    },
    {
-    "id": "H-016",
-    "name": "Dusty Otter",
-    "beat": "bank-bonuses",
-    "score": 0.7434,
-    "kind": "hunter",
-    "rank": 20
-   },
-   {
     "id": "H-026",
     "name": "Slick Otter",
     "beat": "settlements-breach",
-    "score": 0.7358,
+    "score": 0.7551,
     "kind": "hunter",
-    "rank": 21
+    "rank": 20
    },
    {
     "id": "H-002",
     "name": "Lucky Badger",
     "beat": "settlements-breach",
-    "score": 0.733,
+    "score": 0.7523,
+    "kind": "hunter",
+    "rank": 21
+   },
+   {
+    "id": "H-016",
+    "name": "Dusty Otter",
+    "beat": "bank-bonuses",
+    "score": 0.7434,
     "kind": "hunter",
     "rank": 22
    },
@@ -1930,7 +1930,7 @@
     "id": "H-014",
     "name": "Dusty Hawk",
     "beat": "settlements-breach",
-    "score": 0.2786,
+    "score": 0.2859,
     "kind": "hunter",
     "rank": 49
    },
@@ -2354,14 +2354,14 @@
      "T2-051",
      "T2-087",
      "T2-015",
+     "T2-074",
      "T2-063",
      "T2-027",
      "T2-075",
      "T2-039",
-     "T2-074",
+     "T2-002",
      "T2-099",
      "T2-003",
-     "T2-002",
      "T2-038",
      "T2-050",
      "T2-098",
@@ -2464,14 +2464,14 @@
      "T2-051",
      "T2-087",
      "T2-015",
+     "T2-074",
      "T2-063",
      "T2-027",
      "T2-075",
      "T2-039",
-     "T2-074",
+     "T2-002",
      "T2-099",
      "T2-003",
-     "T2-002",
      "T2-038"
     ],
     "eliminated": [
@@ -2577,14 +2577,14 @@
      "T2-015"
     ],
     "eliminated": [
+     "T2-074",
      "T2-063",
      "T2-027",
      "T2-075",
      "T2-039",
-     "T2-074",
+     "T2-002",
      "T2-099",
      "T2-003",
-     "T2-002",
      "T2-038"
     ]
    }
@@ -2638,12 +2638,20 @@
     "rank": 3
    },
    {
+    "id": "T2-074",
+    "name": "Apex Wily Hawk",
+    "beat": "settlements-breach",
+    "score": 4.7845,
+    "kind": "elite",
+    "rank": 4
+   },
+   {
     "id": "T2-063",
     "name": "Apex Sharp Mole",
     "beat": "settlements-new",
     "score": 4.7771,
     "kind": "elite",
-    "rank": 4
+    "rank": 5
    },
    {
     "id": "T2-027",
@@ -2651,7 +2659,7 @@
     "beat": "settlements-new",
     "score": 4.7501,
     "kind": "elite",
-    "rank": 5
+    "rank": 6
    },
    {
     "id": "T2-075",
@@ -2659,7 +2667,7 @@
     "beat": "settlements-new",
     "score": 4.7012,
     "kind": "elite",
-    "rank": 6
+    "rank": 7
    },
    {
     "id": "T2-039",
@@ -2667,15 +2675,15 @@
     "beat": "settlements-new",
     "score": 4.6742,
     "kind": "elite",
-    "rank": 7
+    "rank": 8
    },
    {
-    "id": "T2-074",
-    "name": "Apex Wily Hawk",
+    "id": "T2-002",
+    "name": "Apex Lucky Badger",
     "beat": "settlements-breach",
-    "score": 4.6619,
+    "score": 4.6471,
     "kind": "elite",
-    "rank": 8
+    "rank": 9
    },
    {
     "id": "T2-099",
@@ -2683,7 +2691,7 @@
     "beat": "settlements-new",
     "score": 4.6344,
     "kind": "elite",
-    "rank": 9
+    "rank": 10
    },
    {
     "id": "T2-003",
@@ -2691,21 +2699,13 @@
     "beat": "settlements-new",
     "score": 4.5338,
     "kind": "elite",
-    "rank": 10
-   },
-   {
-    "id": "T2-002",
-    "name": "Apex Lucky Badger",
-    "beat": "settlements-breach",
-    "score": 4.5279,
-    "kind": "elite",
     "rank": 11
    },
    {
     "id": "T2-038",
     "name": "Apex Rusty Beaver",
     "beat": "settlements-breach",
-    "score": 4.404,
+    "score": 4.5199,
     "kind": "elite",
     "rank": 12
    },
@@ -2713,7 +2713,7 @@
     "id": "T2-050",
     "name": "Apex Peppy Marmot",
     "beat": "settlements-breach",
-    "score": 4.3466,
+    "score": 4.461,
     "kind": "elite",
     "rank": 13
    },
@@ -2721,7 +2721,7 @@
     "id": "T2-098",
     "name": "Apex Calm Beaver",
     "beat": "settlements-breach",
-    "score": 4.2923,
+    "score": 4.4052,
     "kind": "elite",
     "rank": 14
    },
@@ -2729,7 +2729,7 @@
     "id": "H-050",
     "name": "Peppy Marmot",
     "beat": "settlements-breach",
-    "score": 4.1964,
+    "score": 4.3068,
     "kind": "seed",
     "rank": 15
    },
@@ -2737,7 +2737,7 @@
     "id": "T2-014",
     "name": "Apex Dusty Hawk",
     "beat": "settlements-breach",
-    "score": 4.1864,
+    "score": 4.2966,
     "kind": "elite",
     "rank": 16
    },
@@ -2745,7 +2745,7 @@
     "id": "T2-026",
     "name": "Apex Slick Otter",
     "beat": "settlements-breach",
-    "score": 4.1807,
+    "score": 4.2907,
     "kind": "elite",
     "rank": 17
    },
@@ -2753,7 +2753,7 @@
     "id": "T2-086",
     "name": "Apex Bold Otter",
     "beat": "settlements-breach",
-    "score": 4.0362,
+    "score": 4.1424,
     "kind": "elite",
     "rank": 18
    },
@@ -2761,7 +2761,7 @@
     "id": "T2-062",
     "name": "Apex Sharp Badger",
     "beat": "settlements-breach",
-    "score": 4.0193,
+    "score": 4.1251,
     "kind": "elite",
     "rank": 19
    },
@@ -3450,10 +3450,10 @@
      "T3-075",
      "T3-015",
      "T3-063",
+     "T3-014",
      "T2-051",
      "T3-027",
      "T3-039",
-     "T3-014",
      "T2-087",
      "T2-015",
      "T3-003",
@@ -3560,10 +3560,10 @@
      "T3-075",
      "T3-015",
      "T3-063",
+     "T3-014",
      "T2-051",
      "T3-027",
      "T3-039",
-     "T3-014",
      "T2-087",
      "T2-015",
      "T3-003",
@@ -3673,10 +3673,10 @@
     ],
     "eliminated": [
      "T3-063",
+     "T3-014",
      "T2-051",
      "T3-027",
      "T3-039",
-     "T3-014",
      "T2-087",
      "T2-015",
      "T3-003",
@@ -3741,12 +3741,20 @@
     "rank": 4
    },
    {
+    "id": "T3-014",
+    "name": "Prime Dusty Hawk",
+    "beat": "settlements-breach",
+    "score": 5.0058,
+    "kind": "elite",
+    "rank": 5
+   },
+   {
     "id": "T2-051",
     "name": "Apex Frugal Ferret",
     "beat": "settlements-new",
     "score": 4.9914,
     "kind": "seed",
-    "rank": 5
+    "rank": 6
    },
    {
     "id": "T3-027",
@@ -3754,21 +3762,13 @@
     "beat": "settlements-new",
     "score": 4.9874,
     "kind": "elite",
-    "rank": 6
+    "rank": 7
    },
    {
     "id": "T3-039",
     "name": "Prime Rusty Coyote",
     "beat": "settlements-new",
     "score": 4.9521,
-    "kind": "elite",
-    "rank": 7
-   },
-   {
-    "id": "T3-014",
-    "name": "Prime Dusty Hawk",
-    "beat": "settlements-breach",
-    "score": 4.8774,
     "kind": "elite",
     "rank": 8
    },
@@ -3816,7 +3816,7 @@
     "id": "T3-026",
     "name": "Prime Slick Otter",
     "beat": "settlements-breach",
-    "score": 4.4279,
+    "score": 4.5445,
     "kind": "elite",
     "rank": 14
    },
@@ -3824,7 +3824,7 @@
     "id": "T3-074",
     "name": "Prime Wily Hawk",
     "beat": "settlements-breach",
-    "score": 4.4192,
+    "score": 4.5355,
     "kind": "elite",
     "rank": 15
    },
@@ -3832,7 +3832,7 @@
     "id": "T3-038",
     "name": "Prime Rusty Beaver",
     "beat": "settlements-breach",
-    "score": 4.3437,
+    "score": 4.458,
     "kind": "elite",
     "rank": 16
    },
@@ -3840,7 +3840,7 @@
     "id": "T3-086",
     "name": "Prime Bold Otter",
     "beat": "settlements-breach",
-    "score": 4.3288,
+    "score": 4.4428,
     "kind": "elite",
     "rank": 17
    },
@@ -3848,7 +3848,7 @@
     "id": "T3-002",
     "name": "Prime Lucky Badger",
     "beat": "settlements-breach",
-    "score": 4.3013,
+    "score": 4.4145,
     "kind": "elite",
     "rank": 18
    },
@@ -3856,7 +3856,7 @@
     "id": "T3-098",
     "name": "Prime Calm Beaver",
     "beat": "settlements-breach",
-    "score": 4.2416,
+    "score": 4.3532,
     "kind": "elite",
     "rank": 19
    },
@@ -3864,7 +3864,7 @@
     "id": "T3-062",
     "name": "Prime Sharp Badger",
     "beat": "settlements-breach",
-    "score": 4.1653,
+    "score": 4.2749,
     "kind": "elite",
     "rank": 20
    },
@@ -3872,7 +3872,7 @@
     "id": "T3-050",
     "name": "Prime Peppy Marmot",
     "beat": "settlements-breach",
-    "score": 3.9678,
+    "score": 4.0723,
     "kind": "elite",
     "rank": 21
    },
