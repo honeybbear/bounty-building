@@ -1,12 +1,12 @@
 {
- "run_date": "2026-12-10",
+ "run_date": "2026-12-11",
  "seed": 42,
  "banned_beats": [
   "settlements-no-proof"
  ],
  "opportunity_count": 153,
  "scorable_opportunity_count": 148,
- "active_opportunity_count": 62,
+ "active_opportunity_count": 61,
  "rounds": [
   {
    "round": 1,
@@ -4008,7 +4008,7 @@
     "id": "T3-052",
     "name": "Prime Frugal Badger",
     "beat": "bank-bonuses",
-    "score": 1.0527,
+    "score": 1.0778,
     "kind": "elite",
     "rank": 38
    },
@@ -4016,7 +4016,7 @@
     "id": "T3-004",
     "name": "Prime Lucky Hawk",
     "beat": "bank-bonuses",
-    "score": 1.0343,
+    "score": 1.059,
     "kind": "elite",
     "rank": 39
    },
@@ -4024,7 +4024,7 @@
     "id": "T3-076",
     "name": "Prime Wily Otter",
     "beat": "bank-bonuses",
-    "score": 1.0243,
+    "score": 1.0487,
     "kind": "elite",
     "rank": 40
    },
@@ -4032,7 +4032,7 @@
     "id": "T3-100",
     "name": "Prime Calm Marmot",
     "beat": "bank-bonuses",
-    "score": 1.0152,
+    "score": 1.0394,
     "kind": "elite",
     "rank": 41
    },
@@ -4040,7 +4040,7 @@
     "id": "T3-028",
     "name": "Prime Slick Beaver",
     "beat": "bank-bonuses",
-    "score": 0.9947,
+    "score": 1.0184,
     "kind": "elite",
     "rank": 42
    },
@@ -4048,7 +4048,7 @@
     "id": "T3-064",
     "name": "Prime Sharp Hawk",
     "beat": "bank-bonuses",
-    "score": 0.9809,
+    "score": 1.0042,
     "kind": "elite",
     "rank": 43
    },
@@ -4056,7 +4056,7 @@
     "id": "T3-040",
     "name": "Prime Rusty Marmot",
     "beat": "bank-bonuses",
-    "score": 0.9724,
+    "score": 0.9955,
     "kind": "elite",
     "rank": 44
    },
@@ -4064,7 +4064,7 @@
     "id": "T3-016",
     "name": "Prime Dusty Otter",
     "beat": "bank-bonuses",
-    "score": 0.9529,
+    "score": 0.9756,
     "kind": "elite",
     "rank": 45
    },
@@ -4072,7 +4072,7 @@
     "id": "T3-088",
     "name": "Prime Bold Beaver",
     "beat": "bank-bonuses",
-    "score": 0.9326,
+    "score": 0.9548,
     "kind": "elite",
     "rank": 46
    },

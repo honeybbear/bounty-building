@@ -552,7 +552,8 @@
    "proof_required": "notice-id",
    "verified": "2026-10-08",
    "verification": "secondary",
-   "source_note": "Verified 2026-10-08 via claimdepot.com + classaction.org (court-authorized site mcleandatasettlement.com, prelim approval Aug 12, 2026)"
+   "source_note": "Verified 2026-10-08 via claimdepot.com + classaction.org (court-authorized site mcleandatasettlement.com, prelim approval Aug 12, 2026)",
+   "status": "expired"
   },
   {
    "id": "kimco-2026",
