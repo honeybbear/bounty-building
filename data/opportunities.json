@@ -1671,7 +1671,8 @@
    "title": "KeyBank checking bonus $300 / $500",
    "value_desc": "$300 (Key Smart Checking) or $500 (Key Select Checking) bonus",
    "verified": "2026-10-19",
-   "verification": "secondary"
+   "verification": "secondary",
+   "status": "expired"
   },
   {
    "beat": "settlements-breach",
