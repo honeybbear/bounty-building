@@ -245,7 +245,8 @@
    "proof_required": "records",
    "verified": "2026-10-07",
    "verification": "primary",
-   "source_note": "Verified 2026-10-07 via PR Newswire court-authorized notice + classaction.org (official site TWCameraSettlement.com)"
+   "source_note": "Verified 2026-10-07 via PR Newswire court-authorized notice + classaction.org (official site TWCameraSettlement.com)",
+   "status": "expired"
   },
   {
    "beat": "state-programs",
@@ -568,7 +569,8 @@
    "proof_required": "notice-id",
    "verified": "2026-10-08",
    "verification": "secondary",
-   "source_note": "Verified 2026-10-08 via claimdepot.com (updated 2 days ago; settlement site kimcodatasettlement.com, admin Kroll) + classaction.org"
+   "source_note": "Verified 2026-10-08 via claimdepot.com (updated 2 days ago; settlement site kimcodatasettlement.com, admin Kroll) + classaction.org",
+   "status": "expired"
   },
   {
    "id": "holt-2026",
@@ -977,7 +979,8 @@
    "proof_required": "notice-id",
    "verified": "2026-10-11",
    "verification": "secondary",
-   "source_note": "Verified 2026-10-11 via claimdepot.com + topclassactions.com + openclassactions.com + eosguidehub.com; Hardy v. State Farm Mutual Auto Ins. Co., W.D. Wash. 2:25-cv-00072-RSM; admin Kroll; final hearing Oct 30, 2026"
+   "source_note": "Verified 2026-10-11 via claimdepot.com + topclassactions.com + openclassactions.com + eosguidehub.com; Hardy v. State Farm Mutual Auto Ins. Co., W.D. Wash. 2:25-cv-00072-RSM; admin Kroll; final hearing Oct 30, 2026",
+   "status": "expired"
   },
   {
    "id": "suffolk-redlight-2026",
@@ -1734,7 +1737,8 @@
    "title": "Union Savings Bank up to $400 checking + savings bonus",
    "value_desc": "Up to $400 ($150 direct deposit + $100 debit purchases + $150 savings)",
    "verification": "primary",
-   "verified": "2026-10-20"
+   "verified": "2026-10-20",
+   "status": "expired"
   },
   {
    "beat": "bank-bonuses",
@@ -1861,7 +1865,8 @@
    "title": "Simplilearn $3M video privacy (VPPA) settlement",
    "value_desc": "Equal pro-rata share of $3M fund (no per-person estimate published)",
    "verification": "primary",
-   "verified": "2026-10-22"
+   "verified": "2026-10-22",
+   "status": "expired"
   },
   {
    "beat": "settlements-new",
@@ -2124,7 +2129,8 @@
    "title": "Quadrant Technologies $900K WA job postings settlement",
    "value_desc": "Est. $17.93 per claimant (notice estimate; equal share of net fund, capped at $5,000)",
    "verified": "2026-10-25",
-   "verification": "secondary"
+   "verification": "secondary",
+   "status": "expired"
   },
   {
    "beat": "settlements-new",
