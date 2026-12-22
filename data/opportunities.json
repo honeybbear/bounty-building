@@ -140,7 +140,8 @@
    "proof_required": "notice-id",
    "verified": "2026-10-07",
    "source_note": "Verified 2026-10-07 via claimdepot.com + classaction.org (Kroll Settlement Administration LLC)",
-   "verification": "secondary"
+   "verification": "secondary",
+   "status": "expired"
   },
   {
    "beat": "settlements-breach",
@@ -230,7 +231,8 @@
    "proof_required": "records",
    "verified": "2026-10-16",
    "verification": "secondary",
-   "source_note": "Verified 2026-10-07 via foxnews.com + macrumors.com + claimdepot.com (official site smartphoneaisettlement.com); re-verified 2026-10-16: official smartphoneaisettlement.com opened live (Verita Global admin, $25/device, deadline Dec 21, 2026, serial number required)"
+   "source_note": "Verified 2026-10-07 via foxnews.com + macrumors.com + claimdepot.com (official site smartphoneaisettlement.com); re-verified 2026-10-16: official smartphoneaisettlement.com opened live (Verita Global admin, $25/device, deadline Dec 21, 2026, serial number required)",
+   "status": "expired"
   },
   {
    "beat": "settlements-new",
@@ -442,7 +444,8 @@
    "title": "Kroger $17M prescription copay settlement",
    "value_desc": "Pro rata share of $17M fund based on copays paid",
    "verified": "2026-10-07",
-   "verification": "primary"
+   "verification": "primary",
+   "status": "expired"
   },
   {
    "beat": "settlements-new",
@@ -917,7 +920,8 @@
    "proof_required": "notice-id",
    "verified": "2026-10-11",
    "verification": "primary",
-   "source_note": "Verified 2026-10-11 via PR Newswire official notice (Kroll admin) + classaction.org + openclassactions; fairness hearing Feb 1, 2027"
+   "source_note": "Verified 2026-10-11 via PR Newswire official notice (Kroll admin) + classaction.org + openclassactions; fairness hearing Feb 1, 2027",
+   "status": "expired"
   },
   {
    "id": "jbs-mental-health-2026",
@@ -2344,7 +2348,8 @@
    "title": "ConnectAmerica.com $4M TCPA robocall settlement",
    "value_desc": "Est. $275 per person (equal share of $4M fund after fees/costs, pro-rata if claims exceed cap)",
    "verification": "primary",
-   "verified": "2026-10-28"
+   "verified": "2026-10-28",
+   "status": "expired"
   },
   {
    "beat": "settlements-new",
