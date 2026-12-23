@@ -171,7 +171,8 @@
    "proof_required": "notice-id",
    "verified": "2026-10-07",
    "source_note": "Verified 2026-10-07 via classaction.org (court-approved settlement website)",
-   "verification": "secondary"
+   "verification": "secondary",
+   "status": "expired"
   },
   {
    "beat": "settlements-breach",
@@ -1978,7 +1979,8 @@
    "title": "Knott's Berry Farm / Great America $11.24M ticket fee settlement",
    "value_desc": "$8 per person (not per ticket); $8 cash by claim or $8 Six Flags credit automatically",
    "verification": "secondary",
-   "verified": "2026-10-23"
+   "verified": "2026-10-23",
+   "status": "expired"
   },
   {
    "beat": "settlements-new",
