@@ -156,7 +156,8 @@
    "proof_required": "notice-id",
    "verified": "2026-10-07",
    "source_note": "Verified 2026-10-07 via claimdepot.com (Simpluris Inc. administrator)",
-   "verification": "secondary"
+   "verification": "secondary",
+   "status": "expired"
   },
   {
    "beat": "settlements-breach",
@@ -906,7 +907,8 @@
    "proof_required": "notice-id",
    "verified": "2026-10-11",
    "verification": "primary",
-   "source_note": "Verified 2026-10-11 via official settlement site (antigodatabreachsettlement.com) + claimdepot; admin Atticus Administration; fairness hearing Dec 14, 2026"
+   "source_note": "Verified 2026-10-11 via official settlement site (antigodatabreachsettlement.com) + claimdepot; admin Atticus Administration; fairness hearing Dec 14, 2026",
+   "status": "expired"
   },
   {
    "id": "innovative-renal-care-2026",
@@ -1065,7 +1067,8 @@
    "proof_required": "notice-id",
    "verified": "2026-10-12",
    "verification": "secondary",
-   "source_note": "Verified 2026-10-12 via openclassactions.com (linked official site cdstcpasettlement.com) + claimdepot.com; Chaviano v. Coast Dental Services, LLC, Case No. 2026-013610-CA-01, Circuit Court Miami-Dade County FL; admin Analytics Consulting LLC; final approval hearing Dec 9, 2026"
+   "source_note": "Verified 2026-10-12 via openclassactions.com (linked official site cdstcpasettlement.com) + claimdepot.com; Chaviano v. Coast Dental Services, LLC, Case No. 2026-013610-CA-01, Circuit Court Miami-Dade County FL; admin Analytics Consulting LLC; final approval hearing Dec 9, 2026",
+   "status": "expired"
   },
   {
    "id": "indegene-tcpa-2026",
