@@ -218,7 +218,8 @@
    "proof_required": "notice-id",
    "verified": "2026-10-07",
    "verification": "secondary",
-   "source_note": "Verified 2026-10-07 via openclassactions.com + USA Today + claimdepot.com (official site EquifaxFairCreditReportingSettlement.com, Verita administrator)"
+   "source_note": "Verified 2026-10-07 via openclassactions.com + USA Today + claimdepot.com (official site EquifaxFairCreditReportingSettlement.com, Verita administrator)",
+   "status": "expired"
   },
   {
    "beat": "settlements-new",
@@ -876,7 +877,8 @@
    "proof_required": "notice-id",
    "verified": "2026-10-11",
    "verification": "primary",
-   "source_note": "Verified 2026-10-11 via official settlement site (kellybenefitssettlement.com) + claimdepot + openclassactions + classaction.org; admin Kroll; final approval hearing Jan 12, 2027"
+   "source_note": "Verified 2026-10-11 via official settlement site (kellybenefitssettlement.com) + claimdepot + openclassactions + classaction.org; admin Kroll; final approval hearing Jan 12, 2027",
+   "status": "expired"
   },
   {
    "id": "dap-health-2026",
@@ -1208,7 +1210,8 @@
    "proof_required": "records",
    "verified": "2026-10-14",
    "verification": "primary",
-   "source_note": "Verified 2026-10-14: businesswire summary notice (Robbins Geller, Oct 6, 2026) names official site napcosecuritiessettlement.com, admin Verita Global (c/o Verita Global, PO Box 301170, Los Angeles CA 90030-1170, 1-888-808-1323), claim deadline Dec 28, 2026 (online or postmarked), prelim approval Sep 8, 2026 by Judge Brian M. Cogan (E.D.N.Y.), Zornberg v. NAPCO Security Technologies, Inc. No. 1:23-cv-06465-BMC; opt-out deadline Nov 26, 2026; fairness hearing Dec 17, 2026; claimdepot + openclassactions cross-check claim deadline and docs (broker confirmations/statements, last-four SSN/TIN)."
+   "source_note": "Verified 2026-10-14: businesswire summary notice (Robbins Geller, Oct 6, 2026) names official site napcosecuritiessettlement.com, admin Verita Global (c/o Verita Global, PO Box 301170, Los Angeles CA 90030-1170, 1-888-808-1323), claim deadline Dec 28, 2026 (online or postmarked), prelim approval Sep 8, 2026 by Judge Brian M. Cogan (E.D.N.Y.), Zornberg v. NAPCO Security Technologies, Inc. No. 1:23-cv-06465-BMC; opt-out deadline Nov 26, 2026; fairness hearing Dec 17, 2026; claimdepot + openclassactions cross-check claim deadline and docs (broker confirmations/statements, last-four SSN/TIN).",
+   "status": "expired"
   },
   {
    "id": "community-dental-care-2026",
@@ -1444,7 +1447,8 @@
    "title": "Equifax $100M credit-score error (FCRA) settlement",
    "value_desc": "Est. $95-$280 per claimant, equal pro-rata shares of $100M non-reversionary fund; actual amount varies with valid claims and court-approved fees/expenses",
    "verification": "primary",
-   "verified": "2026-10-16"
+   "verified": "2026-10-16",
+   "status": "expired"
   },
   {
    "beat": "settlements-new",
