@@ -188,7 +188,8 @@
    "proof_required": "notice-id",
    "verified": "2026-10-07",
    "source_note": "Verified 2026-10-07 via classaction.org (court-authorized settlement website)",
-   "verification": "secondary"
+   "verification": "secondary",
+   "status": "expired"
   },
   {
    "beat": "settlements-new",
@@ -203,7 +204,8 @@
    "proof_required": "notice-id",
    "verified": "2026-10-07",
    "verification": "secondary",
-   "source_note": "Verified 2026-10-07 via openclassactions.com + RFD-TV (official site DeereRepairSettlement.com, Angeion Group administrator)"
+   "source_note": "Verified 2026-10-07 via openclassactions.com + RFD-TV (official site DeereRepairSettlement.com, Angeion Group administrator)",
+   "status": "expired"
   },
   {
    "beat": "settlements-new",
@@ -266,7 +268,8 @@
    "proof_required": "records",
    "verified": "2026-10-07",
    "verification": "primary",
-   "source_note": "Verified 2026-10-07 via PA Dept of Revenue (lasp.org) + PA Senate PTRR pages (official portal mypath.pa.gov)"
+   "source_note": "Verified 2026-10-07 via PA Dept of Revenue (lasp.org) + PA Senate PTRR pages (official portal mypath.pa.gov)",
+   "status": "expired"
   },
   {
    "beat": "state-programs",
@@ -1909,7 +1912,8 @@
    "title": "Marqeta $13M securities settlement",
    "value_desc": "Pro-rata share of $13M net fund",
    "verification": "primary",
-   "verified": "2026-10-22"
+   "verified": "2026-10-22",
+   "status": "expired"
   },
   {
    "beat": "settlements-new",
@@ -2159,7 +2163,8 @@
    "title": "HealthPort underwriting records fee settlement",
    "value_desc": "67.5% of alleged overcharge per covered request (from HealthPort invoice records; up to $197,720.39 total, pro rata if claims exceed it)",
    "verified": "2026-10-25",
-   "verification": "secondary"
+   "verification": "secondary",
+   "status": "expired"
   },
   {
    "beat": "bank-bonuses",
@@ -2406,7 +2411,8 @@
    "title": "Wilson Bank & Trust $600 checking bonus",
    "value_desc": "$600 total ($200 per qualifying statement cycle, max 3 of first 4 cycles)",
    "verification": "primary",
-   "verified": "2026-10-28"
+   "verified": "2026-10-28",
+   "status": "expired"
   }
  ]
 }
